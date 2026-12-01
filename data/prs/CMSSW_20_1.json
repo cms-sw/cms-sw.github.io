@@ -391,6 +391,38 @@
       "updated_at": "1795531830",
       "user": "felicepantaleo"
     },
+    "51281": {
+      "additions": 5,
+      "auther_ref": "fix-pythia8-lhe-initiator-info-master",
+      "auther_sha": "c200377e7dcb75db43a7b5c50ba91e95c588ac6e",
+      "author": "michael-pitt",
+      "body": "#### PR description:\r\n\r\nThis PR passes the hard-process initiator flavours and longitudinal\r\nmomentum fractions from `LHAupLesHouches` to Pythia through\r\n`LHAup::setIdX()`.\r\n\r\nPythia's native `LHAupLHEF` reader provides this information, but the\r\nCMSSW `LHAupLesHouches` adapter currently does not. Consequently,\r\nPythia modules that consume the initiator IDs and momentum fractions\r\ncannot correctly process externally supplied LHE events.\r\n\r\nThis was observed when using the Pythia 8.3 photoproduction module with\r\nexternal photon-initiated LHE events:\r\n\r\n- `Photon:ProcessType = 4`\r\n- `PDF:beamA2gamma = on`\r\n- `PDF:beamB2gamma = on`\r\n- `Photon:sampleQ2 = on`\r\n\r\nWithout `setIdX()`, the incoming-particle IDs and momentum fractions are\r\nnot available to the photoproduction module, and Pythia fails to process\r\nthe events. With this change, external photon-initiated events are\r\nprocessed correctly and Pythia generates the transverse recoil of the\r\nintact protons.\r\n\r\nThe values passed to `setIdX()` are derived from information already\r\npresent in `HEPEUP` and `HEPRUP`. This reproduces the behaviour of\r\nPythia's native LHE reader and is expected to be transparent to standard\r\nexternal-LHE workflows.\r\n\r\nThere are no additional CMSSW PR dependencies.\r\n\r\nRelevant Pythia documentation:\r\n- [Photoproduction](https://pythia.org/latest-manual/Photoproduction.html)\r\n- [Pythia update history](https://pythia.org/history/)\r\n\r\n#### PR validation:\r\n\r\n- Successfully compiled `GeneratorInterface/Pythia8Interface` in a\r\n  CMSSW_17_0_X and 16_1_X development areas.\r\n- Validated the equivalent modification in CMSSW_15_0_2 using Pythia\r\n  8.311 and external gamma-gamma to tau-tau LHE events.\r\n- Processed 5000 external LHE events with\r\n  `Photon:sampleQ2 = on`.\r\n- Pythia successfully processed 4988 of 5000 events, corresponding to\r\n  a matching acceptance of 99.8%.\r\n- Verified that accepted events contain two intact final-state protons\r\n  with nonzero transverse momentum.\r\n- A standalone Pythia 8.311 test using the same LHE interface and\r\n  settings gave consistent behaviour.\r\n\r\nThis is not a backport. After the master PR is merged, backports are\r\nintended for the maintained CMSSW_17_0_X, CMSSW_16_1_X, CMSSW_16_0_X, CMSSW_15_1_X  and\r\nCMSSW_15_0_X release cycles, which use Pythia versions supporting\r\nintermediate photon-virtuality sampling for external events (Py8.310).\r\n",
+      "branch": "master",
+      "changed_files": 1,
+      "closed_at": "1796124484",
+      "comments": 14,
+      "commits": 1,
+      "created_at": "1782163838",
+      "deletions": 0,
+      "labels": [
+        "code-checks-approved",
+        "fully-signed",
+        "generators-approved",
+        "orp-approved",
+        "tests-approved"
+      ],
+      "merge_commit_sha": "13850f0f01cb92232f23d43270d4aaa7fbb8ea65",
+      "merged_at": "1796124484",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_20_1_X",
+      "number": 51281,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "Pass LHE initiator information to Pythia8",
+      "updated_at": "1796124484",
+      "user": "michael-pitt"
+    },
     "51587": {
       "additions": 2722,
       "auther_ref": "feature/calo-cluster-soa",
