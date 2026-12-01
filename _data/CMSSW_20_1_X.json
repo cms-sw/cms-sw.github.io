@@ -15,7 +15,7 @@
         "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-11-29-0000/el8_amd64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-11-29-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-11-29-0000/el9_amd64_gcc14..IB/CMSSW_20_1_X/master",
-        "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-11-26-2300/el9_amd64_gcc15..IB/CMSSW_20_1_X/g15",
+        "el9_amd64_gcc15": "ERR/CMSSW_20_1_X_2026-12-01-1100/el9_amd64_gcc15..IB/CMSSW_20_1_X/g15",
         "el9_amd64_gcc16": "IB/CMSSW_20_1_X_2026-11-26-2300/el9_amd64_gcc16..IB/CMSSW_20_1_X/gcc16",
         "fc42_riscv64_gcc15": "remotes/origin/IB/CMSSW_20_1_X/g15..IB/CMSSW_20_1_X/g15"
       },
@@ -154,15 +154,6 @@
             "number": "11040",
             "title": "Update tag for L1Trigger-TrackTrigger to V00-04-01",
             "url": "https://github.com/cms-sw/cmsdist/pull/11040"
-          },
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": true,
-            "hash": "6b35d335e015c1a0d53d3f1090863dc16beeb566",
-            "is_merge_commit": false,
-            "number": "11038",
-            "title": "Update tag for RecoTracker-MkFit to V00-20-03",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11038"
           }
         ],
         "el9_amd64_gcc16": [
@@ -430,6 +421,12 @@
           "details": {},
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/addOnTests.log",
           "passed": true
+        },
+        {
+          "arch": "el9_amd64_gcc15",
+          "details": {},
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/addOnTests.log",
+          "passed": true
         }
       ],
       "base_branch": "CMSSW_20_1_X",
@@ -441,6 +438,16 @@
           },
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/new/logAnalysis.pkl",
           "passed": "passed"
+        },
+        {
+          "arch": "el9_amd64_gcc15",
+          "details": {
+            "compError": 50,
+            "ignoreWarning": 1115,
+            "linkError": 2
+          },
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/new/logAnalysis.pkl",
+          "passed": "error"
         }
       ],
       "check-headers": "passed",
@@ -457,10 +464,22 @@
         "el9_amd64_gcc15": "ERR/CMSSW_20_1_X_2026-12-01-1100/el9_amd64_gcc15"
       },
       "cmsdist_compared_tags": {
-        "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-11-29-0000/el9_amd64_gcc14..IB/CMSSW_20_1_X_2026-11-29-0000/el9_amd64_gcc14"
+        "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-11-29-0000/el9_amd64_gcc14..IB/CMSSW_20_1_X_2026-11-29-0000/el9_amd64_gcc14",
+        "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-11-26-2300/el9_amd64_gcc15..ERR/CMSSW_20_1_X_2026-12-01-1100/el9_amd64_gcc15"
       },
       "cmsdist_merged_prs": {
-        "el9_amd64_gcc14": []
+        "el9_amd64_gcc14": [],
+        "el9_amd64_gcc15": [
+          {
+            "author_login": "cms-sw",
+            "from_merge_commit": true,
+            "hash": "6b35d335e015c1a0d53d3f1090863dc16beeb566",
+            "is_merge_commit": false,
+            "number": "11038",
+            "title": "Update tag for RecoTracker-MkFit to V00-20-03",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11038"
+          }
+        ]
       },
       "comp_baseline": "not-found",
       "comp_baseline_state": "errors",
@@ -470,6 +489,10 @@
       "dupDict": [
         {
           "arch": "el9_amd64_gcc14",
+          "passed": "passed"
+        },
+        {
+          "arch": "el9_amd64_gcc15",
           "passed": "passed"
         }
       ],
@@ -499,12 +522,32 @@
             "passed": "passed",
             "release_name": "CMSSW_20_1_X_2026-12-01-1100"
           },
+          "amd_mi300x/el9_amd64_gcc15": {
+            "arch": "el9_amd64_gcc15",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/gpu/amd_mi300x/unitTests-summary.log",
+            "gpu": "amd_mi300x",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-01-1100"
+          },
           "amd_w7900/el9_amd64_gcc14": {
             "arch": "el9_amd64_gcc14",
             "details": {
               "num_fails": "0"
             },
             "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/gpu/amd_w7900/unitTests-summary.log",
+            "gpu": "amd_w7900",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-01-1100"
+          },
+          "amd_w7900/el9_amd64_gcc15": {
+            "arch": "el9_amd64_gcc15",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/gpu/amd_w7900/unitTests-summary.log",
             "gpu": "amd_w7900",
             "passed": "passed",
             "release_name": "CMSSW_20_1_X_2026-12-01-1100"
@@ -519,6 +562,26 @@
             "passed": "passed",
             "release_name": "CMSSW_20_1_X_2026-12-01-1100"
           },
+          "nvidia_h100/el9_amd64_gcc15": {
+            "arch": "el9_amd64_gcc15",
+            "details": {
+              "num_fails": "1"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/gpu/nvidia_h100/unitTests-summary.log",
+            "gpu": "nvidia_h100",
+            "passed": "failed",
+            "release_name": "CMSSW_20_1_X_2026-12-01-1100"
+          },
+          "nvidia_l4/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/gpu/nvidia_l4/unitTests-summary.log",
+            "gpu": "nvidia_l4",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-01-1100"
+          },
           "nvidia_l40s/el9_amd64_gcc14": {
             "arch": "el9_amd64_gcc14",
             "details": {
@@ -529,6 +592,16 @@
             "passed": "passed",
             "release_name": "CMSSW_20_1_X_2026-12-01-1100"
           },
+          "nvidia_l40s/el9_amd64_gcc15": {
+            "arch": "el9_amd64_gcc15",
+            "details": {
+              "num_fails": "1"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/gpu/nvidia_l40s/unitTests-summary.log",
+            "gpu": "nvidia_l40s",
+            "passed": "failed",
+            "release_name": "CMSSW_20_1_X_2026-12-01-1100"
+          },
           "nvidia_t4/el9_amd64_gcc14": {
             "arch": "el9_amd64_gcc14",
             "details": {
@@ -537,6 +610,16 @@
             "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/gpu/nvidia_t4/unitTests-summary.log",
             "gpu": "nvidia_t4",
             "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-01-1100"
+          },
+          "nvidia_t4/el9_amd64_gcc15": {
+            "arch": "el9_amd64_gcc15",
+            "details": {
+              "num_fails": "1"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/gpu/nvidia_t4/unitTests-summary.log",
+            "gpu": "nvidia_t4",
+            "passed": "failed",
             "release_name": "CMSSW_20_1_X_2026-12-01-1100"
           }
         },
@@ -672,6 +755,17 @@
           "done": true,
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/pyRelValMatrixLogs/run/runall-report-step123-.log",
           "passed": false
+        },
+        {
+          "arch": "el9_amd64_gcc15",
+          "details": {
+            "known_failed": 0,
+            "num_failed": 1,
+            "num_passed": 47
+          },
+          "done": false,
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/pyRelValMatrixLogs/run/runall-report-step123-.log",
+          "passed": false
         }
       ],
       "static_checks": "el9_amd64_gcc14:",
@@ -681,7 +775,8 @@
         "status": "passed"
       },
       "tests_archs": [
-        "el9_amd64_gcc14"
+        "el9_amd64_gcc14",
+        "el9_amd64_gcc15"
       ],
       "utests": [
         {
@@ -690,6 +785,14 @@
             "num_fails": "0"
           },
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/unitTests-summary.log",
+          "passed": "passed"
+        },
+        {
+          "arch": "el9_amd64_gcc15",
+          "details": {
+            "num_fails": "0"
+          },
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-11/CMSSW_20_1_X_2026-12-01-1100/unitTests-summary.log",
           "passed": "passed"
         }
       ],
