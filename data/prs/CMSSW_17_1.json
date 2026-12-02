@@ -1,6 +1,40 @@
 {
   "cmsdist": {},
   "cmssw": {
+    "52224": {
+      "additions": 324,
+      "auther_ref": "cmsRun_options_170x",
+      "auther_sha": "296e596eb7477835ae6fc7353779cc12fe181323",
+      "author": "fwyzard",
+      "body": "#### PR description:\r\n\r\nAdd support for setting process.options from the command line:\r\n```bash\r\ncmsRun -o numberOfThreads=32 -o numberOfStreams=24 -o 'accelerators=\"gpu-*\"' config.py\r\n```\r\nis equivalent to setting\r\n```python\r\nprocess.options.numberOfThreads = 32\r\nprocess.options.numberOfStreams = 24\r\nprocess.options.accelerators = [ \"gpu-*\" ]\r\n```\r\nin `config.py`.\r\n\r\n#### PR validation:\r\n\r\nNew and existing unit tests pass.\r\n\r\n\r\n#### If this PR is a backport please specify the original PR\r\n\r\nBackport of #50585 to CMSSW 17.1.x, for Run 3 usage.",
+      "branch": "CMSSW_17_1_X",
+      "changed_files": 12,
+      "closed_at": "1796189255",
+      "comments": 30,
+      "commits": 3,
+      "created_at": "1792241356",
+      "deletions": 59,
+      "labels": [
+        "backport-ok",
+        "code-checks-approved",
+        "core-approved",
+        "fully-signed",
+        "ngt",
+        "orp-approved",
+        "tests-approved"
+      ],
+      "merge_commit_sha": "20860ad319377c4319de6d81adcf870f65a61ed0",
+      "merged_at": "1796189255",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_17_1_X",
+      "number": 52224,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "[17.1] Add support for setting `process.options` from the command line",
+      "updated_at": "1796189256",
+      "user": "fwyzard"
+    },
     "52615": {
       "additions": 6,
       "auther_ref": "ExtraMuon_CMSSW_17_1_X",
