@@ -277,8 +277,8 @@
             "arch": "el9_amd64_gcc14",
             "details": {
               "known_failed": 0,
-              "num_failed": 4,
-              "num_passed": 5
+              "num_failed": 35,
+              "num_passed": 503
             },
             "done": false,
             "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-01-2300/other/rntuple/pyRelValMatrixLogs/run/runall-report-step123-.log",
@@ -290,7 +290,7 @@
       },
       "piechart": "inprogress",
       "prod_arch": "el9_amd64_gcc14",
-      "profiling": "inprogress",
+      "profiling": "found",
       "python3_tests": [],
       "reco_event_loop": "inprogress",
       "release_name": "CMSSW_20_1_X_2026-12-01-2300",
@@ -300,8 +300,8 @@
           "arch": "el9_amd64_gcc14",
           "details": {
             "known_failed": 0,
-            "num_failed": 3,
-            "num_passed": 4
+            "num_failed": 39,
+            "num_passed": 1211
           },
           "done": false,
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-01-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
@@ -317,9 +317,11 @@
       "utests": [
         {
           "arch": "el9_amd64_gcc14",
-          "details": {},
-          "file": "['/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-01-2300/new/logAnalysis.pkl']",
-          "passed": "unknown"
+          "details": {
+            "num_fails": "3"
+          },
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-01-2300/unitTests-summary.log",
+          "passed": "failed"
         }
       ],
       "valgrind": "not-found",
@@ -347,7 +349,10 @@
         }
       ],
       "check-headers": "passed",
-      "clang_analyzer": "inprogress",
+      "clang_analyzer": {
+        "data": "/ib-static-analysis/CMSSW_20_1_X_2026-12-01-1600/el9_amd64_gcc14/build-logs",
+        "status": "warning"
+      },
       "class_versions": {
         "data": "/class_versions/CMSSW_20_1_X_2026-12-01-1600/el9_amd64_gcc14/class_versions.html",
         "status": "passed"
@@ -772,7 +777,7 @@
             "details": {
               "known_failed": 0,
               "num_failed": 50,
-              "num_passed": 2866
+              "num_passed": 3507
             },
             "done": false,
             "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-16/CMSSW_20_1_X_2026-12-01-1600/other/rntuple/pyRelValMatrixLogs/run/runall-report-step123-.log",
@@ -802,9 +807,12 @@
           "passed": false
         }
       ],
-      "static_checks": "inprogress",
+      "static_checks": "el9_amd64_gcc14:",
       "static_checks_failures": "not-found",
-      "static_checks_v2": "inprogress",
+      "static_checks_v2": {
+        "arch": "el9_amd64_gcc14",
+        "status": "passed"
+      },
       "tests_archs": [
         "el9_amd64_gcc14"
       ],
@@ -1659,6 +1667,7 @@
         "el9_aarch64_gcc14",
         "el9_amd64_gcc14"
       ],
+      "ubsan-logs": "error",
       "utests": [
         {
           "arch": "el9_amd64_gcc14",
