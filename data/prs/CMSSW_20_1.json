@@ -4183,6 +4183,39 @@
       "title": "Add missing dictionaries",
       "updated_at": "1796313465",
       "user": "makortel"
+    },
+    "52722": {
+      "additions": 0,
+      "auther_ref": "remove-testHGCROCChannelFramer",
+      "auther_sha": "a5c0640975d65318291f8f64d9c30dd5cd8d1034",
+      "author": "smuzaffar",
+      "body": "This PR proposes to drop the additional `testHGCROCChannelFramer` unit test which just runs `HGCROCChannelFramerSerialSync`. Note that `HGCROCChannelFramerSerialSync` is already run by scram from https://github.com/cms-sw/cmssw/blob/master/SimCalorimetry/HGCalSimAlgos/test/BuildFile.xml#L10-L16  ( see IB logs at https://cmssdt.cern.ch/SDT/cgi-bin/logreader/el9_amd64_gcc14/CMSSW_20_1_X_2026-12-02-2300/unitTestLogs/SimCalorimetry/HGCalSimAlgos#/2-10 )\r\n\r\n`testHGCROCChannelFramer` explicitly calls `${LOCALTOP}/test/${SCRAM_ARCH}/HGCROCChannelFramerSerialSync` which is not available IB unit test env.  \r\n\r\nFYI @pfs , as you added this unit test in https://github.com/cms-sw/cmssw/pull/52406",
+      "branch": "master",
+      "changed_files": 1,
+      "closed_at": "1796316990",
+      "comments": 11,
+      "commits": 1,
+      "created_at": "1796299715",
+      "deletions": 2,
+      "labels": [
+        "code-checks-approved",
+        "fully-signed",
+        "orp-approved",
+        "simulation-approved",
+        "tests-approved",
+        "urgent"
+      ],
+      "merge_commit_sha": "8e8909bf8921aaae69b2d87cb7cc1b3dc79b2ee7",
+      "merged_at": "1796316990",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_20_1_X",
+      "number": 52722,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "Remove testHGCROCChannelFramer unit test",
+      "updated_at": "1796316991",
+      "user": "smuzaffar"
     }
   }
 }
