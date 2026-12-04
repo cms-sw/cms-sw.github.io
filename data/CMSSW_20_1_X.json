@@ -16,7 +16,7 @@
         "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-03-1100/el9_amd64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_amd64_gcc15..IB/CMSSW_20_1_X/g15",
-        "el9_amd64_gcc16": "ERR/CMSSW_20_1_X_2026-12-02-0900/el9_amd64_gcc16..IB/CMSSW_20_1_X/gcc16",
+        "el9_amd64_gcc16": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_amd64_gcc16..IB/CMSSW_20_1_X/gcc16",
         "fc42_riscv64_gcc15": "remotes/origin/IB/CMSSW_20_1_X/g15..IB/CMSSW_20_1_X/g15"
       },
       "cmsdist_merged_prs": {
@@ -80,62 +80,7 @@
         "el9_aarch64_gcc14": [],
         "el9_amd64_gcc14": [],
         "el9_amd64_gcc15": [],
-        "el9_amd64_gcc16": [
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": true,
-            "hash": "7f94aa937a205651ebecc0fd844133b78b9f9bf0",
-            "is_merge_commit": false,
-            "number": "11042",
-            "title": "drop py3-tables from cmssw distro",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11042"
-          },
-          {
-            "author_login": "fwyzard",
-            "from_merge_commit": true,
-            "hash": "9f311389c193bc7df5678dcb501ecc81be5b2da2",
-            "is_merge_commit": false,
-            "number": "11026",
-            "title": "Update CUDA to v13.5.0",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11026"
-          },
-          {
-            "author_login": "felicepantaleo",
-            "from_merge_commit": true,
-            "hash": "2e57048a3685c1d4494c2be7caad950e52caf86a",
-            "is_merge_commit": false,
-            "number": "11033",
-            "title": "alpaka: use the develop commit with the Philox and seeding fixes",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11033"
-          },
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": true,
-            "hash": "2f181f6fbdd4fd7ad5ac5d485a7428a65f33c8ba",
-            "is_merge_commit": false,
-            "number": "11045",
-            "title": "build torch with system microarch",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11045"
-          },
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": true,
-            "hash": "fb99328e4ebcd1f72ef011b3ae71496353bb8b4e",
-            "is_merge_commit": false,
-            "number": "11043",
-            "title": "Update fastjet-contrib version to 1.105",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11043"
-          },
-          {
-            "author_login": "sbaldu",
-            "from_merge_commit": true,
-            "hash": "97515ff160023b9d2111231b9bc5993919ee4aec",
-            "is_merge_commit": false,
-            "number": "11044",
-            "title": "Update CLUEstering to patch release `2.14.3`",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11044"
-          }
-        ],
+        "el9_amd64_gcc16": [],
         "fc42_riscv64_gcc15": []
       },
       "comp_baseline": "not-found",
@@ -228,6 +173,12 @@
           "details": {},
           "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-03-2300/addOnTests.log",
           "passed": true
+        },
+        {
+          "arch": "el9_amd64_gcc16",
+          "details": {},
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc16/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-03-2300/addOnTests.log",
+          "passed": true
         }
       ],
       "base_branch": "CMSSW_20_1_X",
@@ -263,6 +214,15 @@
           },
           "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-03-2300/new/logAnalysis.pkl",
           "passed": "passed"
+        },
+        {
+          "arch": "el9_amd64_gcc16",
+          "details": {
+            "compWarning": 423,
+            "ignoreWarning": 1319
+          },
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc16/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-03-2300/new/logAnalysis.pkl",
+          "passed": "warning"
         }
       ],
       "check-headers": "passed",
@@ -278,13 +238,15 @@
         "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-03-1100/el8_amd64_gcc14",
         "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_aarch64_gcc14",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-03-1100/el9_amd64_gcc14",
-        "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_amd64_gcc15"
+        "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_amd64_gcc15",
+        "el9_amd64_gcc16": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_amd64_gcc16"
       },
       "cmsdist_compared_tags": {
         "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-03-1100/el8_amd64_gcc14..IB/CMSSW_20_1_X_2026-12-03-1100/el8_amd64_gcc14",
         "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-02-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_X_2026-12-03-2300/el9_aarch64_gcc14",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-03-1100/el9_amd64_gcc14..IB/CMSSW_20_1_X_2026-12-03-1100/el9_amd64_gcc14",
-        "el9_amd64_gcc15": "ERR/CMSSW_20_1_X_2026-12-02-0900/el9_amd64_gcc15..IB/CMSSW_20_1_X_2026-12-03-2300/el9_amd64_gcc15"
+        "el9_amd64_gcc15": "ERR/CMSSW_20_1_X_2026-12-02-0900/el9_amd64_gcc15..IB/CMSSW_20_1_X_2026-12-03-2300/el9_amd64_gcc15",
+        "el9_amd64_gcc16": "ERR/CMSSW_20_1_X_2026-12-02-0900/el9_amd64_gcc16..IB/CMSSW_20_1_X_2026-12-03-2300/el9_amd64_gcc16"
       },
       "cmsdist_merged_prs": {
         "el8_amd64_gcc14": [],
@@ -301,6 +263,62 @@
         ],
         "el9_amd64_gcc14": [],
         "el9_amd64_gcc15": [
+          {
+            "author_login": "cms-sw",
+            "from_merge_commit": true,
+            "hash": "7f94aa937a205651ebecc0fd844133b78b9f9bf0",
+            "is_merge_commit": false,
+            "number": "11042",
+            "title": "drop py3-tables from cmssw distro",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11042"
+          },
+          {
+            "author_login": "fwyzard",
+            "from_merge_commit": true,
+            "hash": "9f311389c193bc7df5678dcb501ecc81be5b2da2",
+            "is_merge_commit": false,
+            "number": "11026",
+            "title": "Update CUDA to v13.5.0",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11026"
+          },
+          {
+            "author_login": "felicepantaleo",
+            "from_merge_commit": true,
+            "hash": "2e57048a3685c1d4494c2be7caad950e52caf86a",
+            "is_merge_commit": false,
+            "number": "11033",
+            "title": "alpaka: use the develop commit with the Philox and seeding fixes",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11033"
+          },
+          {
+            "author_login": "cms-sw",
+            "from_merge_commit": true,
+            "hash": "2f181f6fbdd4fd7ad5ac5d485a7428a65f33c8ba",
+            "is_merge_commit": false,
+            "number": "11045",
+            "title": "build torch with system microarch",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11045"
+          },
+          {
+            "author_login": "cms-sw",
+            "from_merge_commit": true,
+            "hash": "fb99328e4ebcd1f72ef011b3ae71496353bb8b4e",
+            "is_merge_commit": false,
+            "number": "11043",
+            "title": "Update fastjet-contrib version to 1.105",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11043"
+          },
+          {
+            "author_login": "sbaldu",
+            "from_merge_commit": true,
+            "hash": "97515ff160023b9d2111231b9bc5993919ee4aec",
+            "is_merge_commit": false,
+            "number": "11044",
+            "title": "Update CLUEstering to patch release `2.14.3`",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11044"
+          }
+        ],
+        "el9_amd64_gcc16": [
           {
             "author_login": "cms-sw",
             "from_merge_commit": true,
@@ -377,6 +395,10 @@
         },
         {
           "arch": "el9_amd64_gcc15",
+          "passed": "passed"
+        },
+        {
+          "arch": "el9_amd64_gcc16",
           "passed": "passed"
         }
       ],
@@ -614,7 +636,7 @@
             "details": {
               "known_failed": 50,
               "num_failed": 4,
-              "num_passed": 1335
+              "num_passed": 1344
             },
             "done": false,
             "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/thu/20.1.ROOT6-thu-23/CMSSW_20_1_ROOT6_X_2026-12-03-2300/other/rntuple/pyRelValMatrixLogs/run/runall-report-step123-.log",
@@ -720,6 +742,17 @@
           "done": true,
           "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-03-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
           "passed": false
+        },
+        {
+          "arch": "el9_amd64_gcc16",
+          "details": {
+            "known_failed": 0,
+            "num_failed": 3,
+            "num_passed": 11
+          },
+          "done": false,
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc16/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-03-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
+          "passed": false
         }
       ],
       "static_checks": "el9_amd64_gcc14:",
@@ -732,7 +765,8 @@
         "el8_amd64_gcc14",
         "el9_aarch64_gcc14",
         "el9_amd64_gcc14",
-        "el9_amd64_gcc15"
+        "el9_amd64_gcc15",
+        "el9_amd64_gcc16"
       ],
       "utests": [
         {
@@ -766,6 +800,12 @@
           },
           "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-03-2300/unitTests-summary.log",
           "passed": "failed"
+        },
+        {
+          "arch": "el9_amd64_gcc16",
+          "details": {},
+          "file": "['/data/sdt/buildlogs/el9_amd64_gcc16/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-03-2300/new/logAnalysis.pkl']",
+          "passed": "unknown"
         }
       ],
       "valgrind": "not-found",
@@ -7653,15 +7693,12 @@
       "addons": [],
       "base_branch": "CMSSW_20_1_X",
       "builds": [],
-      "check-headers": "passed",
+      "check-headers": "inprogress",
       "clang_analyzer": {
         "data": "/ib-static-analysis/CMSSW_20_1_X_2026-11-24-2300/el9_amd64_gcc14/build-logs",
         "status": "warning"
       },
-      "class_versions": {
-        "data": "/class_versions/CMSSW_20_1_X_2026-11-24-2300/el9_amd64_gcc14/class_versions.html",
-        "status": "passed"
-      },
+      "class_versions": "inprogress",
       "cmsdistTags": {
         "el10_amd64_gcc15": "IB/CMSSW_20_1_X_2026-11-24-2300/el10_amd64_gcc15",
         "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-11-24-2300/el8_amd64_gcc14",
@@ -7674,10 +7711,10 @@
       "comp_baseline": "not-found",
       "comp_baseline_state": "errors",
       "compared_tags": "CMSSW_20_1_X_2026-11-24-1100-->CMSSW_20_1_X_2026-11-24-2300",
-      "crab_tests": "passed",
+      "crab_tests": "inprogress",
       "dqm_tests": "not-found",
       "dupDict": [],
-      "flawfinder": "found",
+      "flawfinder": "inprogress",
       "fwlite": [],
       "hlt-p2-timing": {
         "arch": "el9_amd64_gcc14",
@@ -7687,16 +7724,9 @@
       "ib_date": "2026-11-24-2300-0000",
       "igprof": "not-found",
       "inProgress": false,
-      "invalid_includes": [
-        {
-          "arch": "el9_amd64_gcc14",
-          "details": {},
-          "file": "/data/sdt/SDT/jenkins-artifacts/invalid-includes/CMSSW_20_1_X_2026-11-24-2300/el9_amd64_gcc14/summary.json",
-          "passed": "passed"
-        }
-      ],
+      "invalid_includes": [],
       "isIB": true,
-      "lizard": "found",
+      "lizard": "inprogress",
       "material_budget": "not-found",
       "material_budget_comparison": "not-found",
       "material_budget_v2": "not-found",
@@ -7856,16 +7886,10 @@
         }
       ],
       "next_ib": false,
-      "piechart": {
-        "data": "el9_amd64_gcc14/38434.21/step3_cpu.resources",
-        "status": "passed"
-      },
-      "profiling": "found",
+      "piechart": "inprogress",
+      "profiling": "inprogress",
       "python3_tests": [],
-      "reco_event_loop": {
-        "data": "el9_amd64_gcc14/38434.21/sorted_RES_CPU_step3.html",
-        "status": "passed"
-      },
+      "reco_event_loop": "inprogress",
       "release_name": "CMSSW_20_1_X_2026-11-24-2300",
       "release_queue": "CMSSW_20_1_X",
       "relvals": [],
@@ -7878,10 +7902,7 @@
       "tests_archs": [],
       "utests": [],
       "valgrind": "not-found",
-      "vtune": {
-        "data": "el9_amd64_gcc14/38434.21/r-step3-38434.21-hs/",
-        "status": "passed"
-      }
+      "vtune": "inprogress"
     },
     {
       "RVExceptions": null,
