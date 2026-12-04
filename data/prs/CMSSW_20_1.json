@@ -929,6 +929,40 @@
       "updated_at": "1796118866",
       "user": "bdanzi"
     },
+    "52486": {
+      "additions": 10,
+      "auther_ref": "fix-trackster-nano-axis-yz-swap",
+      "auther_sha": "d631be1d7a180627ae784a18a15febdf86e545b7",
+      "author": "mmarriot",
+      "body": " #### PR description: \n \n The trackster tables of the HGCAL and NGT scouting NanoAOD write the axis components the wrong way round: `eVector0_y` holds `eigenvectors()[0].z`, and `eVector0_z` holds `eigenvectors()[0].y`. This PR swaps them back\nin all five places:\n\n- `DPGAnalysis/HGCalNanoAOD/python/hgcalTracksters_cfi.py`\n- `HLTrigger/NGTScouting/python/hltTracksters_cfi.py`\n- `HLTrigger/NGTScouting/python/hltSimTracksters_cfi.py`\n\nOnly the `eVector0_y` and `eVector0_z` branches change.\n\n#### PR validation:\n\nOn ttbar 0PU, for CLUEstering tracksters above 5 GeV (641 tracksters), the median |cos| between the axis and the barycenter direction goes from 0.21 to 0.999.",
+      "branch": "master",
+      "changed_files": 3,
+      "closed_at": "1796368622",
+      "comments": 15,
+      "commits": 1,
+      "created_at": "1794389229",
+      "deletions": 10,
+      "labels": [
+        "bug-fix",
+        "code-checks-approved",
+        "fully-signed",
+        "hlt-approved",
+        "orp-approved",
+        "tests-approved",
+        "xpog-approved"
+      ],
+      "merge_commit_sha": "06140fc91144296f1780f9e07ad54c8e8b5f99ad",
+      "merged_at": "1796368622",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_20_1_X",
+      "number": 52486,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "Fix the swapped y and z components of the trackster principal axis in the HGCAL and NGT scouting NanoAOD",
+      "updated_at": "1796368624",
+      "user": "mmarriot"
+    },
     "52491": {
       "additions": 48,
       "auther_ref": "ColumnNames",
@@ -4186,6 +4220,39 @@
       "title": "Remove testHGCROCChannelFramer unit test",
       "updated_at": "1796316991",
       "user": "smuzaffar"
+    },
+    "52730": {
+      "additions": 30,
+      "auther_ref": "Phase2-hgx369n4",
+      "auther_sha": "4395e0a9cbf3f8c2f0d5feecf5aac540b8ccb5e2",
+      "author": "bsunanda",
+      "body": "#### PR description:\n\nCorrect the bug in HGCalNeighbourFinder for deaaling with the silicon cells on -z side\n\n#### PR validation:\n\nTested using the scripts in Geometry/HGCalGeometry/test\n\n#### If this PR is a backport please specify the original PR and why you need to backport that PR. If this PR will be backported please specify to which release cycle the backport is meant for:\n\nIt is a bug fix",
+      "branch": "master",
+      "changed_files": 3,
+      "closed_at": "1796368509",
+      "comments": 10,
+      "commits": 2,
+      "created_at": "1796351787",
+      "deletions": 19,
+      "labels": [
+        "bug-fix",
+        "code-checks-approved",
+        "fully-signed",
+        "geometry-approved",
+        "orp-approved",
+        "tests-approved"
+      ],
+      "merge_commit_sha": "4cc5a1faf878fdb6b35ebd469e86d61048d4fdfa",
+      "merged_at": "1796368508",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_20_1_X",
+      "number": 52730,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "Phase2-hgx369n4 Correct the bug in HGCalNeighbourFinder for dealing with the silicon cells on -z side",
+      "updated_at": "1796368511",
+      "user": "bsunanda"
     }
   }
 }
