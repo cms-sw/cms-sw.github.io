@@ -13,7 +13,7 @@
       "cmsdist_compared_tags": {
         "el8_aarch64_gcc13": "IB/CMSSW_17_1_X_2026-11-29-2300/el8_aarch64_gcc13..IB/CMSSW_17_1_X/master",
         "el8_amd64_gcc13": "IB/CMSSW_17_1_X_2026-12-03-1100/el8_amd64_gcc13..IB/CMSSW_17_1_X/master",
-        "el9_amd64_gcc13": "IB/CMSSW_17_1_X_2026-11-29-0000/el9_amd64_gcc13..IB/CMSSW_17_1_X/master"
+        "el9_amd64_gcc13": "IB/CMSSW_17_1_X_2026-12-03-2300/el9_amd64_gcc13..IB/CMSSW_17_1_X/master"
       },
       "cmsdist_merged_prs": {
         "el8_aarch64_gcc13": [
@@ -28,17 +28,7 @@
           }
         ],
         "el8_amd64_gcc13": [],
-        "el9_amd64_gcc13": [
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": false,
-            "hash": "4ad49cb1f7aff63f9e27fb878f84bf3a3935285e",
-            "is_merge_commit": false,
-            "number": "11041",
-            "title": "[17.1.X] Update L1Trigger-TrackTrigger version to V00-04-01",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11041"
-          }
-        ]
+        "el9_amd64_gcc13": []
       },
       "comp_baseline": "not-found",
       "comp_baseline_state": "errors",
@@ -84,6 +74,12 @@
           "details": {},
           "file": "/data/sdt/buildlogs/el8_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/addOnTests.log",
           "passed": true
+        },
+        {
+          "arch": "el9_amd64_gcc13",
+          "details": {},
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/addOnTests.log",
+          "passed": true
         }
       ],
       "base_branch": "CMSSW_17_1_X",
@@ -95,22 +91,47 @@
           },
           "file": "/data/sdt/buildlogs/el8_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/new/logAnalysis.pkl",
           "passed": "passed"
+        },
+        {
+          "arch": "el9_amd64_gcc13",
+          "details": {
+            "ignoreWarning": 1051
+          },
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/new/logAnalysis.pkl",
+          "passed": "passed"
         }
       ],
       "check-headers": "passed",
-      "clang_analyzer": "inprogress",
+      "clang_analyzer": {
+        "data": "/ib-static-analysis/CMSSW_17_1_X_2026-12-03-2300/el8_amd64_gcc13/build-logs",
+        "status": "warning"
+      },
       "class_versions": {
         "data": "/class_versions/CMSSW_17_1_X_2026-12-03-2300/el8_amd64_gcc13/class_versions.html",
         "status": "passed"
       },
       "cmsdistTags": {
-        "el8_amd64_gcc13": "IB/CMSSW_17_1_X_2026-12-03-1100/el8_amd64_gcc13"
+        "el8_aarch64_gcc13": "IB/CMSSW_17_1_X_2026-12-03-2300/el8_aarch64_gcc13",
+        "el8_amd64_gcc13": "IB/CMSSW_17_1_X_2026-12-03-1100/el8_amd64_gcc13",
+        "el9_amd64_gcc13": "IB/CMSSW_17_1_X_2026-12-03-2300/el9_amd64_gcc13"
       },
       "cmsdist_compared_tags": {
-        "el8_amd64_gcc13": "IB/CMSSW_17_1_X_2026-12-03-1100/el8_amd64_gcc13..IB/CMSSW_17_1_X_2026-12-03-1100/el8_amd64_gcc13"
+        "el8_amd64_gcc13": "IB/CMSSW_17_1_X_2026-12-03-1100/el8_amd64_gcc13..IB/CMSSW_17_1_X_2026-12-03-1100/el8_amd64_gcc13",
+        "el9_amd64_gcc13": "IB/CMSSW_17_1_X_2026-11-29-0000/el9_amd64_gcc13..IB/CMSSW_17_1_X_2026-12-03-2300/el9_amd64_gcc13"
       },
       "cmsdist_merged_prs": {
-        "el8_amd64_gcc13": []
+        "el8_amd64_gcc13": [],
+        "el9_amd64_gcc13": [
+          {
+            "author_login": "cms-sw",
+            "from_merge_commit": false,
+            "hash": "4ad49cb1f7aff63f9e27fb878f84bf3a3935285e",
+            "is_merge_commit": false,
+            "number": "11041",
+            "title": "[17.1.X] Update L1Trigger-TrackTrigger version to V00-04-01",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11041"
+          }
+        ]
       },
       "comp_baseline": "not-found",
       "comp_baseline_state": "errors",
@@ -120,6 +141,10 @@
       "dupDict": [
         {
           "arch": "el8_amd64_gcc13",
+          "passed": "passed"
+        },
+        {
+          "arch": "el9_amd64_gcc13",
           "passed": "passed"
         }
       ],
@@ -177,7 +202,60 @@
             "release_name": "CMSSW_17_1_X_2026-12-03-2300"
           }
         },
-        "relvals": {}
+        "relvals": {
+          "amd_mi300x/el8_amd64_gcc13": {
+            "arch": "el8_amd64_gcc13",
+            "details": {
+              "known_failed": 0,
+              "num_failed": 0,
+              "num_passed": 209
+            },
+            "done": false,
+            "file": "/data/sdt/buildlogs/el8_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/gpu/amd_mi300x/pyRelValMatrixLogs/run/runall-report-step123-.log",
+            "gpu": "amd_mi300x",
+            "passed": true,
+            "release_name": "CMSSW_17_1_X_2026-12-03-2300"
+          },
+          "amd_w7900/el8_amd64_gcc13": {
+            "arch": "el8_amd64_gcc13",
+            "details": {
+              "known_failed": 0,
+              "num_failed": 0,
+              "num_passed": 209
+            },
+            "done": false,
+            "file": "/data/sdt/buildlogs/el8_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/gpu/amd_w7900/pyRelValMatrixLogs/run/runall-report-step123-.log",
+            "gpu": "amd_w7900",
+            "passed": true,
+            "release_name": "CMSSW_17_1_X_2026-12-03-2300"
+          },
+          "nvidia_h100/el8_amd64_gcc13": {
+            "arch": "el8_amd64_gcc13",
+            "details": {
+              "known_failed": 0,
+              "num_failed": 0,
+              "num_passed": 159
+            },
+            "done": false,
+            "file": "/data/sdt/buildlogs/el8_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/gpu/nvidia_h100/pyRelValMatrixLogs/run/runall-report-step123-.log",
+            "gpu": "nvidia_h100",
+            "passed": true,
+            "release_name": "CMSSW_17_1_X_2026-12-03-2300"
+          },
+          "nvidia_l40s/el8_amd64_gcc13": {
+            "arch": "el8_amd64_gcc13",
+            "details": {
+              "known_failed": 0,
+              "num_failed": 0,
+              "num_passed": 165
+            },
+            "done": false,
+            "file": "/data/sdt/buildlogs/el8_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/gpu/nvidia_l40s/pyRelValMatrixLogs/run/runall-report-step123-.log",
+            "gpu": "nvidia_l40s",
+            "passed": true,
+            "release_name": "CMSSW_17_1_X_2026-12-03-2300"
+          }
+        }
       },
       "hlt-p2-timing": "inprogress",
       "hlt_tests": "passed",
@@ -230,16 +308,31 @@
             "num_failed": 2,
             "num_passed": 4827
           },
-          "done": false,
+          "done": true,
           "file": "/data/sdt/buildlogs/el8_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
+          "passed": false
+        },
+        {
+          "arch": "el9_amd64_gcc13",
+          "details": {
+            "known_failed": 0,
+            "num_failed": 1,
+            "num_passed": 12
+          },
+          "done": false,
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
           "passed": false
         }
       ],
-      "static_checks": "inprogress",
+      "static_checks": "el8_amd64_gcc13:",
       "static_checks_failures": "not-found",
-      "static_checks_v2": "inprogress",
+      "static_checks_v2": {
+        "arch": "el8_amd64_gcc13",
+        "status": "passed"
+      },
       "tests_archs": [
-        "el8_amd64_gcc13"
+        "el8_amd64_gcc13",
+        "el9_amd64_gcc13"
       ],
       "utests": [
         {
@@ -249,6 +342,12 @@
           },
           "file": "/data/sdt/buildlogs/el8_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/unitTests-summary.log",
           "passed": "passed"
+        },
+        {
+          "arch": "el9_amd64_gcc13",
+          "details": {},
+          "file": "['/data/sdt/buildlogs/el9_amd64_gcc13/www/thu/17.1-thu-23/CMSSW_17_1_X_2026-12-03-2300/new/logAnalysis.pkl']",
+          "passed": "unknown"
         }
       ],
       "valgrind": "not-found",
@@ -4012,44 +4111,31 @@
       "addons": [],
       "base_branch": "CMSSW_17_1_X",
       "builds": [],
-      "check-headers": "passed",
-      "clang_analyzer": {
-        "data": "/ib-static-analysis/CMSSW_17_1_X_2026-11-24-2300/el8_amd64_gcc13/build-logs",
-        "status": "warning"
-      },
-      "class_versions": {
-        "data": "/class_versions/CMSSW_17_1_X_2026-11-24-2300/el8_amd64_gcc13/class_versions.html",
-        "status": "passed"
-      },
+      "check-headers": "inprogress",
+      "clang_analyzer": "inprogress",
+      "class_versions": "inprogress",
       "cmsdistTags": {},
       "cmsdist_compared_tags": {},
       "cmsdist_merged_prs": {},
       "comp_baseline": "not-found",
       "comp_baseline_state": "errors",
       "compared_tags": "CMSSW_17_1_X_2026-11-24-1100-->CMSSW_17_1_X_2026-11-24-2300",
-      "crab_tests": "passed",
+      "crab_tests": "inprogress",
       "dqm_tests": "not-found",
       "dupDict": [],
-      "flawfinder": "found",
+      "flawfinder": "inprogress",
       "fwlite": [],
       "hlt-p2-timing": {
         "arch": "el8_amd64_gcc13",
         "status": "passed"
       },
-      "hlt_tests": "passed",
+      "hlt_tests": "inprogress",
       "ib_date": "2026-11-24-2300-0000",
       "igprof": "not-found",
       "inProgress": false,
-      "invalid_includes": [
-        {
-          "arch": "el8_amd64_gcc13",
-          "details": {},
-          "file": "/data/sdt/SDT/jenkins-artifacts/invalid-includes/CMSSW_17_1_X_2026-11-24-2300/el8_amd64_gcc13/summary.json",
-          "passed": "passed"
-        }
-      ],
+      "invalid_includes": [],
       "isIB": true,
-      "lizard": "found",
+      "lizard": "inprogress",
       "material_budget": "not-found",
       "material_budget_comparison": "not-found",
       "material_budget_v2": "not-found",
@@ -4074,107 +4160,70 @@
         }
       ],
       "next_ib": false,
-      "piechart": {
-        "data": "el8_amd64_gcc13/34634.21/step3_cpu.resources",
-        "status": "passed"
-      },
-      "profiling": "found",
+      "piechart": "inprogress",
+      "profiling": "inprogress",
       "python3_tests": [],
-      "reco_event_loop": {
-        "data": "el8_amd64_gcc13/34634.21/sorted_RES_CPU_step3.html",
-        "status": "passed"
-      },
+      "reco_event_loop": "inprogress",
       "release_name": "CMSSW_17_1_X_2026-11-24-2300",
       "release_queue": "CMSSW_17_1_X",
       "relvals": [],
-      "static_checks": "el8_amd64_gcc13:",
+      "static_checks": "inprogress",
       "static_checks_failures": "not-found",
-      "static_checks_v2": {
-        "arch": "el8_amd64_gcc13",
-        "status": "passed"
-      },
+      "static_checks_v2": "inprogress",
       "tests_archs": [],
       "utests": [],
       "valgrind": "not-found",
-      "vtune": {
-        "data": "el8_amd64_gcc13/34634.21/r-step3-34634.21-hs/",
-        "status": "passed"
-      }
+      "vtune": "inprogress"
     },
     {
       "RVExceptions": null,
       "addons": [],
       "base_branch": "CMSSW_17_1_X",
       "builds": [],
-      "check-headers": "passed",
-      "clang_analyzer": {
-        "data": "/ib-static-analysis/CMSSW_17_1_X_2026-11-24-1100/el8_amd64_gcc13/build-logs",
-        "status": "warning"
-      },
-      "class_versions": {
-        "data": "/class_versions/CMSSW_17_1_X_2026-11-24-1100/el8_amd64_gcc13/class_versions.html",
-        "status": "passed"
-      },
+      "check-headers": "inprogress",
+      "clang_analyzer": "inprogress",
+      "class_versions": "inprogress",
       "cmsdistTags": {},
       "cmsdist_compared_tags": {},
       "cmsdist_merged_prs": {},
       "comp_baseline": "not-found",
       "comp_baseline_state": "errors",
       "compared_tags": "CMSSW_17_1_X_2026-11-23-2300-->CMSSW_17_1_X_2026-11-24-1100",
-      "crab_tests": "passed",
+      "crab_tests": "inprogress",
       "dqm_tests": "not-found",
       "dupDict": [],
-      "flawfinder": "found",
+      "flawfinder": "inprogress",
       "fwlite": [],
       "hlt-p2-timing": {
         "arch": "el8_amd64_gcc13",
         "status": "passed"
       },
-      "hlt_tests": "passed",
+      "hlt_tests": "inprogress",
       "ib_date": "2026-11-24-1100-0000",
       "igprof": "not-found",
       "inProgress": false,
-      "invalid_includes": [
-        {
-          "arch": "el8_amd64_gcc13",
-          "details": {},
-          "file": "/data/sdt/SDT/jenkins-artifacts/invalid-includes/CMSSW_17_1_X_2026-11-24-1100/el8_amd64_gcc13/summary.json",
-          "passed": "passed"
-        }
-      ],
+      "invalid_includes": [],
       "isIB": true,
-      "lizard": "found",
+      "lizard": "inprogress",
       "material_budget": "not-found",
       "material_budget_comparison": "not-found",
       "material_budget_v2": "not-found",
       "merged_prs": [],
       "next_ib": false,
-      "piechart": {
-        "data": "el8_amd64_gcc13/34634.21/step3_cpu.resources",
-        "status": "passed"
-      },
-      "profiling": "found",
+      "piechart": "inprogress",
+      "profiling": "inprogress",
       "python3_tests": [],
-      "reco_event_loop": {
-        "data": "el8_amd64_gcc13/34634.21/sorted_RES_CPU_step3.html",
-        "status": "passed"
-      },
+      "reco_event_loop": "inprogress",
       "release_name": "CMSSW_17_1_X_2026-11-24-1100",
       "release_queue": "CMSSW_17_1_X",
       "relvals": [],
-      "static_checks": "el8_amd64_gcc13:",
+      "static_checks": "inprogress",
       "static_checks_failures": "not-found",
-      "static_checks_v2": {
-        "arch": "el8_amd64_gcc13",
-        "status": "passed"
-      },
+      "static_checks_v2": "inprogress",
       "tests_archs": [],
       "utests": [],
       "valgrind": "not-found",
-      "vtune": {
-        "data": "el8_amd64_gcc13/34634.21/r-step3-34634.21-hs/",
-        "status": "passed"
-      }
+      "vtune": "inprogress"
     },
     {
       "RVExceptions": null,
