@@ -13,7 +13,7 @@
       "cmsdist_compared_tags": {
         "el10_amd64_gcc15": "ERR/CMSSW_20_1_X_2026-12-01-2300/el10_amd64_gcc15..IB/CMSSW_20_1_X/g15",
         "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-06-0000/el8_amd64_gcc14..IB/CMSSW_20_1_X/master",
-        "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_X/master",
+        "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-06-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-06-0000/el9_amd64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_amd64_gcc15..IB/CMSSW_20_1_X/g15",
         "el9_amd64_gcc16": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_amd64_gcc16..IB/CMSSW_20_1_X/gcc16",
@@ -86,17 +86,7 @@
           }
         ],
         "el8_amd64_gcc14": [],
-        "el9_aarch64_gcc14": [
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": false,
-            "hash": "7dc64b6afc4b56c25f020de49a7b95e99fa493ad",
-            "is_merge_commit": false,
-            "number": "11047",
-            "title": "Update PyTorch to version 2.15.0",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11047"
-          }
-        ],
+        "el9_aarch64_gcc14": [],
         "el9_amd64_gcc14": [],
         "el9_amd64_gcc15": [
           {
@@ -172,6 +162,12 @@
           "details": {},
           "file": "/data/sdt/buildlogs/el8_amd64_gcc14/www/sun/20.1-sun-23/CMSSW_20_1_X_2026-12-06-2300/addOnTests.log",
           "passed": true
+        },
+        {
+          "arch": "el9_aarch64_gcc14",
+          "details": {},
+          "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/sun/20.1-sun-23/CMSSW_20_1_X_2026-12-06-2300/addOnTests.log",
+          "passed": true
         }
       ],
       "base_branch": "CMSSW_20_1_X",
@@ -187,10 +183,21 @@
           "details": {},
           "file": "/data/sdt/buildlogs/el8_amd64_gcc14/www/sun/20.1-sun-23/CMSSW_20_1_X_2026-12-06-2300/new/logAnalysis.pkl",
           "passed": "passed"
+        },
+        {
+          "arch": "el9_aarch64_gcc14",
+          "details": {
+            "ignoreWarning": 461
+          },
+          "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/sun/20.1-sun-23/CMSSW_20_1_X_2026-12-06-2300/new/logAnalysis.pkl",
+          "passed": "passed"
         }
       ],
       "check-headers": "passed",
-      "clang_analyzer": "inprogress",
+      "clang_analyzer": {
+        "data": "/ib-static-analysis/CMSSW_20_1_X_2026-12-06-2300/el9_amd64_gcc14/build-logs",
+        "status": "warning"
+      },
       "class_versions": {
         "data": "/class_versions/CMSSW_20_1_X_2026-12-06-2300/el9_amd64_gcc14/class_versions.html",
         "status": "passed"
@@ -202,10 +209,22 @@
       },
       "cmsdist_compared_tags": {
         "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-06-0000/el8_amd64_gcc14..IB/CMSSW_20_1_X_2026-12-06-0000/el8_amd64_gcc14",
+        "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_X_2026-12-06-2300/el9_aarch64_gcc14",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-06-0000/el9_amd64_gcc14..IB/CMSSW_20_1_X_2026-12-06-0000/el9_amd64_gcc14"
       },
       "cmsdist_merged_prs": {
         "el8_amd64_gcc14": [],
+        "el9_aarch64_gcc14": [
+          {
+            "author_login": "cms-sw",
+            "from_merge_commit": false,
+            "hash": "7dc64b6afc4b56c25f020de49a7b95e99fa493ad",
+            "is_merge_commit": false,
+            "number": "11047",
+            "title": "Update PyTorch to version 2.15.0",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11047"
+          }
+        ],
         "el9_amd64_gcc14": []
       },
       "comp_baseline": "not-found",
@@ -216,6 +235,10 @@
       "dupDict": [
         {
           "arch": "el8_amd64_gcc14",
+          "passed": "passed"
+        },
+        {
+          "arch": "el9_aarch64_gcc14",
           "passed": "passed"
         },
         {
@@ -413,12 +436,25 @@
       "next_ib": false,
       "other_data": {
         "relvals": {
+          "rntuple/ROOT642/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "known_failed": 0,
+              "num_failed": 1,
+              "num_passed": 4
+            },
+            "done": false,
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/sun/20.1.ROOT642-sun-23/CMSSW_20_1_ROOT642_X_2026-12-06-2300/other/rntuple/pyRelValMatrixLogs/run/runall-report-step123-.log",
+            "other": "rntuple",
+            "passed": false,
+            "release_name": "CMSSW_20_1_ROOT642_X_2026-12-06-2300"
+          },
           "rntuple/el9_amd64_gcc14": {
             "arch": "el9_amd64_gcc14",
             "details": {
               "known_failed": 0,
               "num_failed": 3,
-              "num_passed": 1859
+              "num_passed": 3706
             },
             "done": false,
             "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/sun/20.1-sun-23/CMSSW_20_1_X_2026-12-06-2300/other/rntuple/pyRelValMatrixLogs/run/runall-report-step123-.log",
@@ -447,9 +483,9 @@
           "details": {
             "known_failed": 0,
             "num_failed": 3,
-            "num_passed": 3198
+            "num_passed": 3820
           },
-          "done": false,
+          "done": true,
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/sun/20.1-sun-23/CMSSW_20_1_X_2026-12-06-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
           "passed": false
         },
@@ -458,18 +494,22 @@
           "details": {
             "known_failed": 0,
             "num_failed": 3,
-            "num_passed": 870
+            "num_passed": 3820
           },
           "done": false,
           "file": "/data/sdt/buildlogs/el8_amd64_gcc14/www/sun/20.1-sun-23/CMSSW_20_1_X_2026-12-06-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
           "passed": false
         }
       ],
-      "static_checks": "inprogress",
+      "static_checks": "el9_amd64_gcc14:",
       "static_checks_failures": "not-found",
-      "static_checks_v2": "inprogress",
+      "static_checks_v2": {
+        "arch": "el9_amd64_gcc14",
+        "status": "passed"
+      },
       "tests_archs": [
         "el8_amd64_gcc14",
+        "el9_aarch64_gcc14",
         "el9_amd64_gcc14"
       ],
       "utests": [
@@ -488,6 +528,12 @@
           },
           "file": "/data/sdt/buildlogs/el8_amd64_gcc14/www/sun/20.1-sun-23/CMSSW_20_1_X_2026-12-06-2300/unitTests-summary.log",
           "passed": "failed"
+        },
+        {
+          "arch": "el9_aarch64_gcc14",
+          "details": {},
+          "file": "['/data/sdt/buildlogs/el9_aarch64_gcc14/www/sun/20.1-sun-23/CMSSW_20_1_X_2026-12-06-2300/new/logAnalysis.pkl']",
+          "passed": "unknown"
         }
       ],
       "valgrind": "not-found",
