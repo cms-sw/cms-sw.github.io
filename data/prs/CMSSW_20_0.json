@@ -1,4 +1,71 @@
 {
   "cmsdist": {},
-  "cmssw": {}
+  "cmssw": {
+    "52665": {
+      "additions": 27,
+      "auther_ref": "fix_PFClusterECLCC_200x",
+      "auther_sha": "7753cc894ff71b6cfb2bb5f487682a9948308925",
+      "author": "fwyzard",
+      "body": "#### PR description:\n\nCurrently `ECLCCCompute1` hooks topo clusters with `atomicCas`, while `representative()` and `ECLCCFlatten` read and write pfrh_topoId with plain accesses.\n\nOn an MI300X the plain loads can see stale values, `ECLCCFlatten` leaves some rechits pointing to a non-root `topoId`, and the later PF clustering kernels read invalid indices and trap.\n\nUse atomic loads and stores for these accesses, as the original ECL-CC code uses volatile ones.\n\nFixes a reproducible crash when running the Run 3 HLT on MI300X GPUs, with no impact on the HLT performance.\n\n#### PR validation:\n\nNo crashes are observed with the fix over 25 tests:\n\nmetric | before | after \n---|---|---\nstability | 4 crashes in 30 jobs | 0 crashes in 25 jobs\nperformance | 97.4  0.3 ev/s | 97.6  0.2 ev/s\n\n#### Backport:\n\nBackport of #52664 to 20.0.x",
+      "branch": "CMSSW_20_0_X",
+      "changed_files": 1,
+      "closed_at": "1796628334",
+      "comments": 17,
+      "commits": 1,
+      "created_at": "1795671507",
+      "deletions": 10,
+      "labels": [
+        "backport-ok",
+        "bug-fix",
+        "fully-signed",
+        "ngt",
+        "orp-approved",
+        "reconstruction-approved",
+        "tests-approved"
+      ],
+      "merge_commit_sha": "a829e5fd59c5ca285d7deca10c5c66b3d29c7b7f",
+      "merged_at": "1796628334",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_20_0_X",
+      "number": 52665,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "[20.0] Use atomic accesses to `pfrh_topoId` in ECL-CC",
+      "updated_at": "1796628336",
+      "user": "fwyzard"
+    },
+    "52706": {
+      "additions": 44,
+      "auther_ref": "quirk-muon-sd-open-hits-20_0",
+      "auther_sha": "acbb0d4c12738975e5284181902f272f753f3606",
+      "author": "tvami",
+      "body": "Backport of https://github.com/cms-sw/cmssw/pull/52696",
+      "branch": "CMSSW_20_0_X",
+      "changed_files": 2,
+      "closed_at": "1796628409",
+      "comments": 7,
+      "commits": 1,
+      "created_at": "1796278104",
+      "deletions": 35,
+      "labels": [
+        "backport-ok",
+        "fully-signed",
+        "orp-approved",
+        "simulation-approved",
+        "tests-approved"
+      ],
+      "merge_commit_sha": "1134f7a85902b424ed5669a25edd0495ef861225",
+      "merged_at": "1796628409",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_20_0_X",
+      "number": 52706,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "[20_0_X] Keep quirk muon SimHits whole",
+      "updated_at": "1796628411",
+      "user": "tvami"
+    }
+  }
 }
