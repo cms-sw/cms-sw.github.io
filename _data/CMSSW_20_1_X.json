@@ -12,7 +12,7 @@
       "cmsdistTags": {},
       "cmsdist_compared_tags": {
         "el10_amd64_gcc15": "ERR/CMSSW_20_1_X_2026-12-01-2300/el10_amd64_gcc15..IB/CMSSW_20_1_X/g15",
-        "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-07-1100/el8_amd64_gcc14..IB/CMSSW_20_1_X/master",
+        "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-07-2300/el8_amd64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-06-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-07-1100/el9_amd64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-12-03-2300/el9_amd64_gcc15..IB/CMSSW_20_1_X/g15",
@@ -112,26 +112,7 @@
             "url": "https://github.com/cms-sw/cmsdist/pull/11044"
           }
         ],
-        "el8_amd64_gcc14": [
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": false,
-            "hash": "e6e358e7fc64265fda59f0af922fdb2c3557c19e",
-            "is_merge_commit": false,
-            "number": "11059",
-            "title": "Update tag for RecoTracker-FinalTrackSelectors to V01-06-03",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11059"
-          },
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": false,
-            "hash": "13511038017f356373efeee61020618794b55f93",
-            "is_merge_commit": false,
-            "number": "11056",
-            "title": "Avoid build form and professor2 for native build system instructionset",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11056"
-          }
-        ],
+        "el8_amd64_gcc14": [],
         "el9_aarch64_gcc14": [
           {
             "author_login": "cms-sw",
@@ -297,23 +278,68 @@
     },
     {
       "RVExceptions": null,
-      "addons": [],
+      "addons": [
+        {
+          "arch": "el8_amd64_gcc14",
+          "details": {},
+          "file": "/data/sdt/buildlogs/el8_amd64_gcc14/www/mon/20.1-mon-23/CMSSW_20_1_X_2026-12-07-2300/addOnTests.log",
+          "passed": true
+        }
+      ],
       "base_branch": "CMSSW_20_1_X",
-      "builds": [],
+      "builds": [
+        {
+          "arch": "el8_amd64_gcc14",
+          "details": {
+            "ignoreWarning": 930
+          },
+          "file": "/data/sdt/buildlogs/el8_amd64_gcc14/www/mon/20.1-mon-23/CMSSW_20_1_X_2026-12-07-2300/new/logAnalysis.pkl",
+          "passed": "passed"
+        }
+      ],
       "check-headers": "inprogress",
       "clang_analyzer": "inprogress",
       "class_versions": "inprogress",
       "cmsdistTags": {
-        "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-07-2300/el8_amd64_gcc14"
+        "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-07-2300/el8_amd64_gcc14",
+        "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-07-2300/el9_amd64_gcc14"
       },
-      "cmsdist_compared_tags": {},
-      "cmsdist_merged_prs": {},
+      "cmsdist_compared_tags": {
+        "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-07-1100/el8_amd64_gcc14..IB/CMSSW_20_1_X_2026-12-07-2300/el8_amd64_gcc14"
+      },
+      "cmsdist_merged_prs": {
+        "el8_amd64_gcc14": [
+          {
+            "author_login": "cms-sw",
+            "from_merge_commit": false,
+            "hash": "e6e358e7fc64265fda59f0af922fdb2c3557c19e",
+            "is_merge_commit": false,
+            "number": "11059",
+            "title": "Update tag for RecoTracker-FinalTrackSelectors to V01-06-03",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11059"
+          },
+          {
+            "author_login": "cms-sw",
+            "from_merge_commit": false,
+            "hash": "13511038017f356373efeee61020618794b55f93",
+            "is_merge_commit": false,
+            "number": "11056",
+            "title": "Avoid build form and professor2 for native build system instructionset",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11056"
+          }
+        ]
+      },
       "comp_baseline": "not-found",
       "comp_baseline_state": "errors",
       "compared_tags": "CMSSW_20_1_X_2026-12-07-1100-->CMSSW_20_1_X_2026-12-07-2300",
       "crab_tests": "inprogress",
       "dqm_tests": "not-found",
-      "dupDict": [],
+      "dupDict": [
+        {
+          "arch": "el8_amd64_gcc14",
+          "passed": "passed"
+        }
+      ],
       "flawfinder": "inprogress",
       "fwlite": [],
       "hlt-p2-timing": "inprogress",
@@ -412,8 +438,17 @@
       "static_checks": "inprogress",
       "static_checks_failures": "not-found",
       "static_checks_v2": "inprogress",
-      "tests_archs": [],
-      "utests": [],
+      "tests_archs": [
+        "el8_amd64_gcc14"
+      ],
+      "utests": [
+        {
+          "arch": "el8_amd64_gcc14",
+          "details": {},
+          "file": "['/data/sdt/buildlogs/el8_amd64_gcc14/www/mon/20.1-mon-23/CMSSW_20_1_X_2026-12-07-2300/new/logAnalysis.pkl']",
+          "passed": "unknown"
+        }
+      ],
       "valgrind": "not-found",
       "vtune": "inprogress"
     },
