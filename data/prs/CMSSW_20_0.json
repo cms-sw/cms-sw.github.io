@@ -1,6 +1,40 @@
 {
   "cmsdist": {},
   "cmssw": {
+    "52649": {
+      "additions": 11,
+      "auther_ref": "phase1-layerstart-device-constant_200",
+      "auther_sha": "77a7aca831e0746524cab61da001e9640c86549f",
+      "author": "fwyzard",
+      "body": "#### PR description:\n\nDeclare `phase1PixelTopology::layerStart` as `HOST_DEVICE_CONSTANT`, like `phase2PixelTopology::layerStart`, so that device code that reads it through `pixelTopology::Phase1::layerStart` (for example `findLayer<Phase1>`) reads a device copy of the array.\n\n#### PR validation:\n\nUnit tests pass.\n\n#### If this PR is a backport please specify the original PR and why you need to backport that PR. If this PR will be backported please specify to which release cycle the backport is meant for:\n\nBackport of #52648.",
+      "branch": "CMSSW_20_0_X",
+      "changed_files": 1,
+      "closed_at": "1796758508",
+      "comments": 11,
+      "commits": 1,
+      "created_at": "1795538818",
+      "deletions": 11,
+      "labels": [
+        "backport-ok",
+        "bug-fix",
+        "fully-signed",
+        "geometry-approved",
+        "ngt",
+        "orp-approved",
+        "tests-approved"
+      ],
+      "merge_commit_sha": "7f7f6e1afc3e0cbab6d7831ad797f9bb4a83da4b",
+      "merged_at": "1796758508",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_20_0_X",
+      "number": 52649,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "[20.0] Make `phase1PixelTopology::layerStart` available in device code",
+      "updated_at": "1796758510",
+      "user": "fwyzard"
+    },
     "52665": {
       "additions": 27,
       "auther_ref": "fix_PFClusterECLCC_200x",
