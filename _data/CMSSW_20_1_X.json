@@ -12,7 +12,7 @@
       "cmsdistTags": {},
       "cmsdist_compared_tags": {
         "el10_amd64_gcc15": "ERR/CMSSW_20_1_X_2026-12-08-2300/el10_amd64_gcc15..IB/CMSSW_20_1_X/g15",
-        "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-08-2300/el8_amd64_gcc14..IB/CMSSW_20_1_X/master",
+        "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-09-1100/el8_amd64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-08-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-09-1100/el9_amd64_gcc14..IB/CMSSW_20_1_X/master",
         "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-12-08-2300/el9_amd64_gcc15..IB/CMSSW_20_1_X/g15",
@@ -58,15 +58,6 @@
             "number": "11065",
             "title": "rocm/miopen: adjust boost/clang-tidy patches for rocm 10.2",
             "url": "https://github.com/cms-sw/cmsdist/pull/11065"
-          },
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": false,
-            "hash": "006998db58f63117d23df130ac0fae87df6b1f54",
-            "is_merge_commit": false,
-            "number": "11067",
-            "title": "Fix ucx bfd support for riscv64",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11067"
           }
         ],
         "el9_aarch64_gcc14": [
@@ -249,6 +240,14 @@
           },
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/new/logAnalysis.pkl",
           "passed": "passed"
+        },
+        {
+          "arch": "el8_amd64_gcc14",
+          "details": {
+            "ignoreWarning": 914
+          },
+          "file": "/data/sdt/buildlogs/el8_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/new/logAnalysis.pkl",
+          "passed": "passed"
         }
       ],
       "check-headers": "passed",
@@ -262,9 +261,21 @@
         "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-09-1100/el9_amd64_gcc14"
       },
       "cmsdist_compared_tags": {
+        "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-08-2300/el8_amd64_gcc14..IB/CMSSW_20_1_X_2026-12-09-1100/el8_amd64_gcc14",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-08-2300/el9_amd64_gcc14..IB/CMSSW_20_1_X_2026-12-09-1100/el9_amd64_gcc14"
       },
       "cmsdist_merged_prs": {
+        "el8_amd64_gcc14": [
+          {
+            "author_login": "cms-sw",
+            "from_merge_commit": false,
+            "hash": "006998db58f63117d23df130ac0fae87df6b1f54",
+            "is_merge_commit": false,
+            "number": "11067",
+            "title": "Fix ucx bfd support for riscv64",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11067"
+          }
+        ],
         "el9_amd64_gcc14": [
           {
             "author_login": "cms-sw",
@@ -284,6 +295,10 @@
       "dqm_tests": "not-found",
       "dupDict": [
         {
+          "arch": "el8_amd64_gcc14",
+          "passed": "passed"
+        },
+        {
           "arch": "el9_amd64_gcc14",
           "passed": "passed"
         }
@@ -301,6 +316,46 @@
       ],
       "gpu_data": {
         "qa": {
+          "amd_mi300x/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/gpu/amd_mi300x/unitTests-summary.log",
+            "gpu": "amd_mi300x",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-09-1100"
+          },
+          "amd_w7900/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/gpu/amd_w7900/unitTests-summary.log",
+            "gpu": "amd_w7900",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-09-1100"
+          },
+          "nvidia_h100/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/gpu/nvidia_h100/unitTests-summary.log",
+            "gpu": "nvidia_h100",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-09-1100"
+          },
+          "nvidia_l4/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/gpu/nvidia_l4/unitTests-summary.log",
+            "gpu": "nvidia_l4",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-09-1100"
+          },
           "nvidia_l40s/el9_amd64_gcc14": {
             "arch": "el9_amd64_gcc14",
             "details": {
@@ -323,6 +378,58 @@
           }
         },
         "relvals": {
+          "amd_mi300x/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "known_failed": 0,
+              "num_failed": 0,
+              "num_passed": 9
+            },
+            "done": false,
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/gpu/amd_mi300x/pyRelValMatrixLogs/run/runall-report-step123-.log",
+            "gpu": "amd_mi300x",
+            "passed": true,
+            "release_name": "CMSSW_20_1_X_2026-12-09-1100"
+          },
+          "amd_w7900/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "known_failed": 0,
+              "num_failed": 0,
+              "num_passed": 9
+            },
+            "done": false,
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/gpu/amd_w7900/pyRelValMatrixLogs/run/runall-report-step123-.log",
+            "gpu": "amd_w7900",
+            "passed": true,
+            "release_name": "CMSSW_20_1_X_2026-12-09-1100"
+          },
+          "nvidia_h100/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "known_failed": 0,
+              "num_failed": 0,
+              "num_passed": 9
+            },
+            "done": false,
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/gpu/nvidia_h100/pyRelValMatrixLogs/run/runall-report-step123-.log",
+            "gpu": "nvidia_h100",
+            "passed": true,
+            "release_name": "CMSSW_20_1_X_2026-12-09-1100"
+          },
+          "nvidia_l40s/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "known_failed": 0,
+              "num_failed": 0,
+              "num_passed": 9
+            },
+            "done": false,
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/gpu/nvidia_l40s/pyRelValMatrixLogs/run/runall-report-step123-.log",
+            "gpu": "nvidia_l40s",
+            "passed": true,
+            "release_name": "CMSSW_20_1_X_2026-12-09-1100"
+          },
           "nvidia_t4/el9_amd64_gcc14": {
             "arch": "el9_amd64_gcc14",
             "details": {
@@ -330,7 +437,7 @@
               "num_failed": 0,
               "num_passed": 208
             },
-            "done": false,
+            "done": true,
             "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/gpu/nvidia_t4/pyRelValMatrixLogs/run/runall-report-step123-.log",
             "gpu": "nvidia_t4",
             "passed": true,
@@ -338,8 +445,11 @@
           }
         }
       },
-      "hlt-p2-timing": "inprogress",
-      "hlt_tests": "inprogress",
+      "hlt-p2-timing": {
+        "arch": "el9_amd64_gcc14",
+        "status": "passed"
+      },
+      "hlt_tests": "passed",
       "ib_date": "2026-12-09-1100-0000",
       "igprof": "not-found",
       "inProgress": false,
@@ -371,11 +481,24 @@
       },
       "release_name": "CMSSW_20_1_X_2026-12-09-1100",
       "release_queue": "CMSSW_20_1_X",
-      "relvals": [],
+      "relvals": [
+        {
+          "arch": "el9_amd64_gcc14",
+          "details": {
+            "known_failed": 0,
+            "num_failed": 1,
+            "num_passed": 0
+          },
+          "done": false,
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/pyRelValMatrixLogs/run/runall-report-step123-.log",
+          "passed": false
+        }
+      ],
       "static_checks": "inprogress",
       "static_checks_failures": "not-found",
       "static_checks_v2": "inprogress",
       "tests_archs": [
+        "el8_amd64_gcc14",
         "el9_amd64_gcc14"
       ],
       "utests": [
@@ -383,6 +506,12 @@
           "arch": "el9_amd64_gcc14",
           "details": {},
           "file": "['/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/new/logAnalysis.pkl']",
+          "passed": "unknown"
+        },
+        {
+          "arch": "el8_amd64_gcc14",
+          "details": {},
+          "file": "['/data/sdt/buildlogs/el8_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-09-1100/new/logAnalysis.pkl']",
           "passed": "unknown"
         }
       ],
@@ -902,12 +1031,32 @@
             "passed": "passed",
             "release_name": "CMSSW_20_1_X_2026-12-08-2300"
           },
+          "amd_mi300x/el9_amd64_gcc15": {
+            "arch": "el9_amd64_gcc15",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/gpu/amd_mi300x/unitTests-summary.log",
+            "gpu": "amd_mi300x",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-08-2300"
+          },
           "amd_w7900/el9_amd64_gcc14": {
             "arch": "el9_amd64_gcc14",
             "details": {
               "num_fails": "0"
             },
             "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/gpu/amd_w7900/unitTests-summary.log",
+            "gpu": "amd_w7900",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-08-2300"
+          },
+          "amd_w7900/el9_amd64_gcc15": {
+            "arch": "el9_amd64_gcc15",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/gpu/amd_w7900/unitTests-summary.log",
             "gpu": "amd_w7900",
             "passed": "passed",
             "release_name": "CMSSW_20_1_X_2026-12-08-2300"
@@ -922,12 +1071,32 @@
             "passed": "passed",
             "release_name": "CMSSW_20_1_X_2026-12-08-2300"
           },
+          "nvidia_h100/el9_amd64_gcc15": {
+            "arch": "el9_amd64_gcc15",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/gpu/nvidia_h100/unitTests-summary.log",
+            "gpu": "nvidia_h100",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-08-2300"
+          },
           "nvidia_l40s/el9_amd64_gcc14": {
             "arch": "el9_amd64_gcc14",
             "details": {
               "num_fails": "0"
             },
             "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/gpu/nvidia_l40s/unitTests-summary.log",
+            "gpu": "nvidia_l40s",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-08-2300"
+          },
+          "nvidia_l40s/el9_amd64_gcc15": {
+            "arch": "el9_amd64_gcc15",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/gpu/nvidia_l40s/unitTests-summary.log",
             "gpu": "nvidia_l40s",
             "passed": "passed",
             "release_name": "CMSSW_20_1_X_2026-12-08-2300"
@@ -1116,9 +1285,9 @@
           "rntuple/ROOT6/el9_aarch64_gcc14": {
             "arch": "el9_aarch64_gcc14",
             "details": {
-              "known_failed": 0,
-              "num_failed": 51,
-              "num_passed": 3293
+              "known_failed": 50,
+              "num_failed": 1,
+              "num_passed": 3497
             },
             "done": false,
             "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/tue/20.1.ROOT6-tue-23/CMSSW_20_1_ROOT6_X_2026-12-08-2300/other/rntuple/pyRelValMatrixLogs/run/runall-report-step123-.log",
