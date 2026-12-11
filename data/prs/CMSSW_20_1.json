@@ -3739,6 +3739,38 @@
       "updated_at": "1796884549",
       "user": "Parsifal-2045"
     },
+    "52790": {
+      "additions": 666,
+      "auther_ref": "rpc-geo-rpcf2030v7_from-CMSSW_20_1_0_pre6",
+      "auther_sha": "d0caf391bd5e050f98feaa6f02604006f0495614",
+      "author": "eigen1907",
+      "body": "#### PR description:\n\nThis PR adds a new Phase-2 RPC endcap geometry XML file (`Geometry/MuonCommonData/data/rpcf/2030/v7/rpcf.xml`) to update the readout sizes, radial positions, and housing dimensions of the Phase-2 iRPC chambers (`RE3/1` and `RE4/1`).\n\n**Motivation:**\nA size mismatch between the Phase-2 iRPC geometry in `rpcf/2030/v6` (used in `Run4D128` / `M16`) and the reference/installed chamber dimensions was reported at the RPC DPG/TRG meeting on Nov 25, 2026. The updated `v7` geometry was presented and approved at the RPC DPG/TRG meeting on Dec 9, 2026:\n- Indico presentation: https://indico.cern.ch/event/1758742/#20-rpc-geometry-status\n\n**Summary of changes (`rpcf/2030/v6` -> `rpcf/2030/v7`):**\n- **iRPC readout plane (`RE3/1`, `RE4/1`):** Resized `Trd1` readout dimensions (`dz`, `dx1`, `dx2`) and updated radial `Translation x` based on CAD/installed chamber reference coordinates. This also corrects the readout opening half-angle from 10.24 to exact 10.0.\n- **Bakelite and Aluminium housings:** Rebuilt in parallel at 10.0 to match the updated readout plane and eliminate the uneven lateral margins in `v6` (0.005 mm top vs. 6.60 mm bottom). Uniform lateral margins matching standard RPC (0.03 mm / 0.5 mm) are applied while keeping the radial margins from iRPC `v3``v6` (4.25 cm for `RE3/1`, 2.20 cm for `RE4/1`, plus 0.5 mm Aluminium).\n\n**Expected changes in output:**\n- None for existing workflows, as `rpcf/2030/v6/rpcf.xml` and existing Phase-2 geometry scenarios (`Run4D128`, etc.) are not modified.\n- No dependencies on other PRs or externals.\n\n#### PR validation:\n\nValidated in CMSSW using `Run4D128` (DD4hep) configured with `rpcf/2030/v7/rpcf.xml`:\n- **Geant4 geometry overlap check:** Ran `SimG4Core/PrintGeomInfo` (based on `g4OverlapCheckRun4DD4hep_cfg.py`) with `nPoints = 10000`, `tolerance = 0.01 mm`, `depth = -1` on `mf:ME3RingP_1`, `mf:ME3RingN_1`, `mf:ME4RingP_1`, and `mf:ME4RingN_1`.\n  - Result: **0/592 overlaps** in `ME3` and `ME4` total (RPC + CSC + Shielding), including **0/276 overlaps** across all endcap RPC volumes (`rpcf:*`).\n- **Simulation & RecHit validation:** Ran 10,000 `TenMu` gun events with standard RPC RecHit reconstruction and compared `v6` vs. `v7` against the reference readout boundaries for `RE3/1` and `RE4/1`.\n\n| `rpcf/2030/v6` (Existing) | `rpcf/2030/v7` (Updated) |\n| :---: | :---: |\n| <img width=\"447\" height=\"332\" alt=\"v6RecHits\" src=\"https://github.com/user-attachments/assets/6509459d-c12a-4b42-b8f1-cde1aaa2ffbc\" /> | <img width=\"447\" height=\"332\" alt=\"v7RecHits\" src=\"https://github.com/user-attachments/assets/29dd48af-ba72-4274-8a07-3ca1bbeabcfe\" /> |\n\n\n#### If this PR is a backport please specify the original PR and why you need to backport that PR. If this PR will be backported please specify to which release cycle the backport is meant for:\n\nNo backport is needed.",
+      "branch": "master",
+      "changed_files": 1,
+      "closed_at": "1796975478",
+      "comments": 8,
+      "commits": 1,
+      "created_at": "1796894956",
+      "deletions": 0,
+      "labels": [
+        "code-checks-approved",
+        "fully-signed",
+        "geometry-approved",
+        "orp-approved",
+        "tests-approved"
+      ],
+      "merge_commit_sha": "68465b3803660c6445cc665c07b932cadfcd38f6",
+      "merged_at": "1796975478",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_20_1_X",
+      "number": 52790,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "Add Phase-2 RPC Endcap geometry rpcf/2030/v7 with updated iRPC sizes",
+      "updated_at": "1796975479",
+      "user": "eigen1907"
+    },
     "52798": {
       "additions": 4,
       "auther_ref": "fixPhase2MuonIsoTracksSequence",
