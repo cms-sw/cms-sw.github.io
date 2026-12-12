@@ -43408,9 +43408,11 @@
         "utests": [
           {
             "arch": "el9_amd64_gcc14",
-            "details": {},
-            "file": "['/data/sdt/buildlogs/el9_amd64_gcc14/www/fri/20.1.UBSAN-fri-23/CMSSW_20_1_UBSAN_X_2026-12-11-2300/new/logAnalysis.pkl']",
-            "passed": "unknown"
+            "details": {
+              "num_fails": "7"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/fri/20.1.UBSAN-fri-23/CMSSW_20_1_UBSAN_X_2026-12-11-2300/unitTests-summary.log",
+            "passed": "failed"
           }
         ],
         "valgrind": "not-found",
@@ -44701,7 +44703,7 @@
           "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-10-2300/el9_amd64_gcc14..IB/CMSSW_20_1_X/master",
           "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-12-10-2300/el9_amd64_gcc15..IB/CMSSW_20_1_X/g15",
           "el9_amd64_gcc16": "IB/CMSSW_20_1_X_2026-12-10-2300/el9_amd64_gcc16..IB/CMSSW_20_1_X/gcc16",
-          "fc42_riscv64_gcc15": "ERR/CMSSW_20_1_X_2026-12-08-2300/fc42_riscv64_gcc15..IB/CMSSW_20_1_X/g15"
+          "fc42_riscv64_gcc15": "ERR/CMSSW_20_1_X_2026-12-10-2300/fc42_riscv64_gcc15..IB/CMSSW_20_1_X/g15"
         },
         "cmsdist_merged_prs": {
           "el10_amd64_gcc15": [],
@@ -44710,71 +44712,7 @@
           "el9_amd64_gcc14": [],
           "el9_amd64_gcc15": [],
           "el9_amd64_gcc16": [],
-          "fc42_riscv64_gcc15": [
-            {
-              "author_login": "cms-sw",
-              "from_merge_commit": true,
-              "hash": "5930eadfdab0e9aa5b98cbadedc342dcfa2281e0",
-              "is_merge_commit": false,
-              "number": "11070",
-              "title": "avoid hard-coded python version in package sources",
-              "url": "https://github.com/cms-sw/cmsdist/pull/11070"
-            },
-            {
-              "author_login": "cms-sw",
-              "from_merge_commit": true,
-              "hash": "ab88a1d4bf0291c18a09fcd5eb6f5f1dfddedf7b",
-              "is_merge_commit": false,
-              "number": "11062",
-              "title": "Update pip/setuptools and latest version of many python packages",
-              "url": "https://github.com/cms-sw/cmsdist/pull/11062"
-            },
-            {
-              "author_login": "akritkbehera",
-              "from_merge_commit": true,
-              "hash": "d1fdc87c96b3963feef30c9b476fef5b6e4b8634",
-              "is_merge_commit": false,
-              "number": "11064",
-              "title": "Add sccache",
-              "url": "https://github.com/cms-sw/cmsdist/pull/11064"
-            },
-            {
-              "author_login": "fwyzard",
-              "from_merge_commit": true,
-              "hash": "aee091020393ad724b853e83e4d8b76b6bf07449",
-              "is_merge_commit": false,
-              "number": "11069",
-              "title": "Update the xtd library with a bugfix for c++23",
-              "url": "https://github.com/cms-sw/cmsdist/pull/11069"
-            },
-            {
-              "author_login": "cms-sw",
-              "from_merge_commit": true,
-              "hash": "3ffe2cdd53e78713dea4f04b728d23aab4153c89",
-              "is_merge_commit": false,
-              "number": "11071",
-              "title": "Update tag for RecoMuon-L3TrackFinder to V00-00-01",
-              "url": "https://github.com/cms-sw/cmsdist/pull/11071"
-            },
-            {
-              "author_login": "cms-sw",
-              "from_merge_commit": true,
-              "hash": "ccf6558459ff8d7aa9ddfe62761e57d789b4be39",
-              "is_merge_commit": false,
-              "number": "11066",
-              "title": "Get the upstream patch for absl/raw_hash_set.h",
-              "url": "https://github.com/cms-sw/cmsdist/pull/11066"
-            },
-            {
-              "author_login": "cms-sw",
-              "from_merge_commit": true,
-              "hash": "3c3bb51a6cba279a5f5e529487f0456b2dc763b9",
-              "is_merge_commit": false,
-              "number": "11065",
-              "title": "rocm/miopen: adjust boost/clang-tidy patches for rocm 10.2",
-              "url": "https://github.com/cms-sw/cmsdist/pull/11065"
-            }
-          ]
+          "fc42_riscv64_gcc15": []
         },
         "comp_baseline": "not-found",
         "comp_baseline_state": "errors",
@@ -45561,6 +45499,12 @@
             "passed": true
           },
           {
+            "arch": "fc42_riscv64_gcc15",
+            "details": {},
+            "file": "/data/sdt/buildlogs/fc42_riscv64_gcc15/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-10-2300/addOnTests.log",
+            "passed": false
+          },
+          {
             "arch": "el9_amd64_gcc16",
             "details": {},
             "file": "/data/sdt/buildlogs/el9_amd64_gcc16/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-10-2300/addOnTests.log",
@@ -45610,6 +45554,18 @@
             "passed": "passed"
           },
           {
+            "arch": "fc42_riscv64_gcc15",
+            "details": {
+              "compError": 603,
+              "compWarning": 2,
+              "ignoreWarning": 490,
+              "linkError": 480,
+              "miscError": 20
+            },
+            "file": "/data/sdt/buildlogs/fc42_riscv64_gcc15/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-10-2300/new/logAnalysis.pkl",
+            "passed": "error"
+          },
+          {
             "arch": "el9_amd64_gcc16",
             "details": {
               "compWarning": 423,
@@ -45634,7 +45590,8 @@
           "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-10-2300/el9_aarch64_gcc14",
           "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-10-2300/el9_amd64_gcc14",
           "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-12-10-2300/el9_amd64_gcc15",
-          "el9_amd64_gcc16": "IB/CMSSW_20_1_X_2026-12-10-2300/el9_amd64_gcc16"
+          "el9_amd64_gcc16": "IB/CMSSW_20_1_X_2026-12-10-2300/el9_amd64_gcc16",
+          "fc42_riscv64_gcc15": "ERR/CMSSW_20_1_X_2026-12-10-2300/fc42_riscv64_gcc15"
         },
         "cmsdist_compared_tags": {
           "el10_amd64_gcc15": "ERR/CMSSW_20_1_X_2026-12-08-2300/el10_amd64_gcc15..IB/CMSSW_20_1_X_2026-12-10-2300/el10_amd64_gcc15",
@@ -45642,7 +45599,8 @@
           "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-10-1800/el9_aarch64_gcc14..IB/CMSSW_20_1_X_2026-12-10-2300/el9_aarch64_gcc14",
           "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-10-1100/el9_amd64_gcc14..IB/CMSSW_20_1_X_2026-12-10-2300/el9_amd64_gcc14",
           "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-12-08-2300/el9_amd64_gcc15..IB/CMSSW_20_1_X_2026-12-10-2300/el9_amd64_gcc15",
-          "el9_amd64_gcc16": "IB/CMSSW_20_1_X_2026-12-08-2300/el9_amd64_gcc16..IB/CMSSW_20_1_X_2026-12-10-2300/el9_amd64_gcc16"
+          "el9_amd64_gcc16": "IB/CMSSW_20_1_X_2026-12-08-2300/el9_amd64_gcc16..IB/CMSSW_20_1_X_2026-12-10-2300/el9_amd64_gcc16",
+          "fc42_riscv64_gcc15": "ERR/CMSSW_20_1_X_2026-12-08-2300/fc42_riscv64_gcc15..ERR/CMSSW_20_1_X_2026-12-10-2300/fc42_riscv64_gcc15"
         },
         "cmsdist_merged_prs": {
           "el10_amd64_gcc15": [
@@ -45916,6 +45874,71 @@
               "title": "rocm/miopen: adjust boost/clang-tidy patches for rocm 10.2",
               "url": "https://github.com/cms-sw/cmsdist/pull/11065"
             }
+          ],
+          "fc42_riscv64_gcc15": [
+            {
+              "author_login": "cms-sw",
+              "from_merge_commit": true,
+              "hash": "5930eadfdab0e9aa5b98cbadedc342dcfa2281e0",
+              "is_merge_commit": false,
+              "number": "11070",
+              "title": "avoid hard-coded python version in package sources",
+              "url": "https://github.com/cms-sw/cmsdist/pull/11070"
+            },
+            {
+              "author_login": "cms-sw",
+              "from_merge_commit": true,
+              "hash": "ab88a1d4bf0291c18a09fcd5eb6f5f1dfddedf7b",
+              "is_merge_commit": false,
+              "number": "11062",
+              "title": "Update pip/setuptools and latest version of many python packages",
+              "url": "https://github.com/cms-sw/cmsdist/pull/11062"
+            },
+            {
+              "author_login": "akritkbehera",
+              "from_merge_commit": true,
+              "hash": "d1fdc87c96b3963feef30c9b476fef5b6e4b8634",
+              "is_merge_commit": false,
+              "number": "11064",
+              "title": "Add sccache",
+              "url": "https://github.com/cms-sw/cmsdist/pull/11064"
+            },
+            {
+              "author_login": "fwyzard",
+              "from_merge_commit": true,
+              "hash": "aee091020393ad724b853e83e4d8b76b6bf07449",
+              "is_merge_commit": false,
+              "number": "11069",
+              "title": "Update the xtd library with a bugfix for c++23",
+              "url": "https://github.com/cms-sw/cmsdist/pull/11069"
+            },
+            {
+              "author_login": "cms-sw",
+              "from_merge_commit": true,
+              "hash": "3ffe2cdd53e78713dea4f04b728d23aab4153c89",
+              "is_merge_commit": false,
+              "number": "11071",
+              "title": "Update tag for RecoMuon-L3TrackFinder to V00-00-01",
+              "url": "https://github.com/cms-sw/cmsdist/pull/11071"
+            },
+            {
+              "author_login": "cms-sw",
+              "from_merge_commit": true,
+              "hash": "ccf6558459ff8d7aa9ddfe62761e57d789b4be39",
+              "is_merge_commit": false,
+              "number": "11066",
+              "title": "Get the upstream patch for absl/raw_hash_set.h",
+              "url": "https://github.com/cms-sw/cmsdist/pull/11066"
+            },
+            {
+              "author_login": "cms-sw",
+              "from_merge_commit": true,
+              "hash": "3c3bb51a6cba279a5f5e529487f0456b2dc763b9",
+              "is_merge_commit": false,
+              "number": "11065",
+              "title": "rocm/miopen: adjust boost/clang-tidy patches for rocm 10.2",
+              "url": "https://github.com/cms-sw/cmsdist/pull/11065"
+            }
           ]
         },
         "comp_baseline": "not-found",
@@ -45946,6 +45969,10 @@
           },
           {
             "arch": "el9_amd64_gcc16",
+            "passed": "error"
+          },
+          {
+            "arch": "fc42_riscv64_gcc15",
             "passed": "error"
           }
         ],
@@ -46355,7 +46382,8 @@
           "el9_aarch64_gcc14",
           "el9_amd64_gcc14",
           "el9_amd64_gcc15",
-          "el9_amd64_gcc16"
+          "el9_amd64_gcc16",
+          "fc42_riscv64_gcc15"
         ],
         "utests": [
           {
@@ -46405,6 +46433,12 @@
             },
             "file": "/data/sdt/buildlogs/el9_amd64_gcc16/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-10-2300/unitTests-summary.log",
             "passed": "failed"
+          },
+          {
+            "arch": "fc42_riscv64_gcc15",
+            "details": {},
+            "file": "['/data/sdt/buildlogs/fc42_riscv64_gcc15/www/thu/20.1-thu-23/CMSSW_20_1_X_2026-12-10-2300/new/logAnalysis.pkl']",
+            "passed": "unknown"
           }
         ],
         "valgrind": "not-found",
