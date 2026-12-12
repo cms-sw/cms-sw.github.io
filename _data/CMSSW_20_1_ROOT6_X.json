@@ -51,6 +51,12 @@
       "RVExceptions": null,
       "addons": [
         {
+          "arch": "el9_amd64_gcc14",
+          "details": {},
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-11-2300/addOnTests.log",
+          "passed": true
+        },
+        {
           "arch": "el9_aarch64_gcc14",
           "details": {},
           "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-11-2300/addOnTests.log",
@@ -59,6 +65,14 @@
       ],
       "base_branch": "CMSSW_20_1_ROOT6_X",
       "builds": [
+        {
+          "arch": "el9_amd64_gcc14",
+          "details": {
+            "ignoreWarning": 2
+          },
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-11-2300/new/logAnalysis.pkl",
+          "passed": "passed"
+        },
         {
           "arch": "el9_aarch64_gcc14",
           "details": {
@@ -70,13 +84,16 @@
       ],
       "check-headers": "not-found",
       "cmsdistTags": {
-        "el9_aarch64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-10-2300/el9_aarch64_gcc14"
+        "el9_aarch64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-10-2300/el9_aarch64_gcc14",
+        "el9_amd64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-10-2300/el9_amd64_gcc14"
       },
       "cmsdist_compared_tags": {
-        "el9_aarch64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-10-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_ROOT6_X_2026-12-10-2300/el9_aarch64_gcc14"
+        "el9_aarch64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-10-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_ROOT6_X_2026-12-10-2300/el9_aarch64_gcc14",
+        "el9_amd64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-10-2300/el9_amd64_gcc14..IB/CMSSW_20_1_ROOT6_X_2026-12-10-2300/el9_amd64_gcc14"
       },
       "cmsdist_merged_prs": {
-        "el9_aarch64_gcc14": []
+        "el9_aarch64_gcc14": [],
+        "el9_amd64_gcc14": []
       },
       "comp_baseline": "not-found",
       "comp_baseline_state": "errors",
@@ -86,6 +103,10 @@
       "dupDict": [
         {
           "arch": "el9_aarch64_gcc14",
+          "passed": "error"
+        },
+        {
+          "arch": "el9_amd64_gcc14",
           "passed": "error"
         }
       ],
@@ -115,14 +136,46 @@
       "python3_tests": [],
       "release_name": "CMSSW_20_1_ROOT6_X_2026-12-11-2300",
       "release_queue": "CMSSW_20_1_ROOT6_X",
-      "relvals": [],
+      "relvals": [
+        {
+          "arch": "el9_amd64_gcc14",
+          "details": {
+            "known_failed": 0,
+            "num_failed": 1,
+            "num_passed": 4
+          },
+          "done": false,
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-11-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
+          "passed": false
+        },
+        {
+          "arch": "el9_aarch64_gcc14",
+          "details": {
+            "known_failed": 1,
+            "num_failed": 1,
+            "num_passed": 4
+          },
+          "done": false,
+          "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-11-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
+          "passed": false
+        }
+      ],
       "static_checks": "not-found",
       "static_checks_failures": "not-found",
       "static_checks_v2": "not-found",
       "tests_archs": [
-        "el9_aarch64_gcc14"
+        "el9_aarch64_gcc14",
+        "el9_amd64_gcc14"
       ],
       "utests": [
+        {
+          "arch": "el9_amd64_gcc14",
+          "details": {
+            "num_fails": "6"
+          },
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-11-2300/unitTests-summary.log",
+          "passed": "failed"
+        },
         {
           "arch": "el9_aarch64_gcc14",
           "details": {},
@@ -1330,30 +1383,11 @@
         "el9_amd64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-06-2300/el9_amd64_gcc14"
       },
       "cmsdist_compared_tags": {
-        "el9_aarch64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-03-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_ROOT6_X_2026-12-06-2300/el9_aarch64_gcc14",
+        "el9_aarch64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-06-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_ROOT6_X_2026-12-06-2300/el9_aarch64_gcc14",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-04-2300/el9_amd64_gcc14..IB/CMSSW_20_1_ROOT6_X_2026-12-06-2300/el9_amd64_gcc14"
       },
       "cmsdist_merged_prs": {
-        "el9_aarch64_gcc14": [
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": true,
-            "hash": "7dc64b6afc4b56c25f020de49a7b95e99fa493ad",
-            "is_merge_commit": false,
-            "number": "11047",
-            "title": "Update PyTorch to version 2.15.0",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11047"
-          },
-          {
-            "author_login": "akritkbehera",
-            "from_merge_commit": false,
-            "hash": "ed23806760fb2931e366c4862e1775bd79354729",
-            "is_merge_commit": false,
-            "number": "11027",
-            "title": "[ROOT6] Updated root to tip of branch master",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11027"
-          }
-        ],
+        "el9_aarch64_gcc14": [],
         "el9_amd64_gcc14": [
           {
             "author_login": "cms-sw",
@@ -1521,12 +1555,6 @@
           "details": {},
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-04-2300/addOnTests.log",
           "passed": true
-        },
-        {
-          "arch": "el9_aarch64_gcc14",
-          "details": {},
-          "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-04-2300/addOnTests.log",
-          "passed": true
         }
       ],
       "base_branch": "CMSSW_20_1_ROOT6_X",
@@ -1538,25 +1566,16 @@
           },
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-04-2300/new/logAnalysis.pkl",
           "passed": "passed"
-        },
-        {
-          "arch": "el9_aarch64_gcc14",
-          "details": {},
-          "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-04-2300/new/logAnalysis.pkl",
-          "passed": "passed"
         }
       ],
       "check-headers": "not-found",
       "cmsdistTags": {
-        "el9_aarch64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-03-2300/el9_aarch64_gcc14",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-04-2300/el9_amd64_gcc14"
       },
       "cmsdist_compared_tags": {
-        "el9_aarch64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-03-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_ROOT6_X_2026-12-03-2300/el9_aarch64_gcc14",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_ROOT6_X_2026-12-04-2300/el9_amd64_gcc14..IB/CMSSW_20_1_ROOT6_X_2026-12-04-2300/el9_amd64_gcc14"
       },
       "cmsdist_merged_prs": {
-        "el9_aarch64_gcc14": [],
         "el9_amd64_gcc14": []
       },
       "comp_baseline": "not-found",
@@ -1565,10 +1584,6 @@
       "crab_tests": "not-found",
       "dqm_tests": "not-found",
       "dupDict": [
-        {
-          "arch": "el9_aarch64_gcc14",
-          "passed": "passed"
-        },
         {
           "arch": "el9_amd64_gcc14",
           "passed": "passed"
@@ -1638,24 +1653,12 @@
           "done": true,
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-04-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
           "passed": false
-        },
-        {
-          "arch": "el9_aarch64_gcc14",
-          "details": {
-            "known_failed": 50,
-            "num_failed": 3,
-            "num_passed": 3648
-          },
-          "done": true,
-          "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-04-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
-          "passed": false
         }
       ],
       "static_checks": "not-found",
       "static_checks_failures": "not-found",
       "static_checks_v2": "not-found",
       "tests_archs": [
-        "el9_aarch64_gcc14",
         "el9_amd64_gcc14"
       ],
       "utests": [
@@ -1665,14 +1668,6 @@
             "num_fails": "1"
           },
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-04-2300/unitTests-summary.log",
-          "passed": "failed"
-        },
-        {
-          "arch": "el9_aarch64_gcc14",
-          "details": {
-            "num_fails": "2"
-          },
-          "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/fri/20.1.ROOT6-fri-23/CMSSW_20_1_ROOT6_X_2026-12-04-2300/unitTests-summary.log",
           "passed": "failed"
         }
       ],
