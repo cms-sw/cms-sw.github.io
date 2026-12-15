@@ -2436,6 +2436,38 @@
       "updated_at": "1796812308",
       "user": "raoatifshad"
     },
+    "52749": {
+      "additions": 40,
+      "auther_ref": "fwgeom-skip-unregistered-run4-master",
+      "auther_sha": "5beb2402372232226196aef038f1ab816e947b24",
+      "author": "alja",
+      "body": "Fix failures in test reported in #52450\n\ntest_dumpRecoGeometry.sh discovered Run4 versions from the GeometryExtendedRun4D*Reco* files only, so geometries without an entry in upgradeProperties['Run4'] (e.g. D500) made dumpRecoGeometry_cfg.py fail with a KeyError. Such versions are now skipped with a message.\n\nThe exit status of the background cmsRun jobs was also never checked, so failures did not fail the test. Each job's PID is now waited on and the script exits non-zero, listing the failed versions.\n\nThis is the master version of #52512 (CMSSW_20_0_X), cherry-picked without changes.\n\n Generated with [Claude Code](https://claude.com/claude-code)\n",
+      "branch": "master",
+      "changed_files": 1,
+      "closed_at": "1797352876",
+      "comments": 8,
+      "commits": 1,
+      "created_at": "1796662339",
+      "deletions": 11,
+      "labels": [
+        "code-checks-approved",
+        "fully-signed",
+        "orp-approved",
+        "tests-approved",
+        "visualization-approved"
+      ],
+      "merge_commit_sha": "bacf9bf90e820027e98c0996dcfc86f5a3c00c6e",
+      "merged_at": "1797352876",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_20_1_X",
+      "number": 52749,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "Fireworks/Geometry: skip unregistered Run4 geometries and catch job failures",
+      "updated_at": "1797352877",
+      "user": "alja"
+    },
     "52753": {
       "additions": 42,
       "auther_ref": "mm_75e33_dev_timing",
