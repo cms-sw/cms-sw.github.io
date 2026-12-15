@@ -10,21 +10,11 @@
       "cmsdistTags": {},
       "cmsdist_compared_tags": {
         "el9_amd64_gcc14": "IB/CMSSW_20_1_ASAN_X_2026-12-14-2300/el9_amd64_gcc14..IB/CMSSW_20_1_X/master",
-        "el9_amd64_gcc15": "IB/CMSSW_20_1_ASAN_X_2026-12-11-2300/el9_amd64_gcc15..IB/CMSSW_20_1_X/g15"
+        "el9_amd64_gcc15": "IB/CMSSW_20_1_ASAN_X_2026-12-14-2300/el9_amd64_gcc15..IB/CMSSW_20_1_X/g15"
       },
       "cmsdist_merged_prs": {
         "el9_amd64_gcc14": [],
-        "el9_amd64_gcc15": [
-          {
-            "author_login": "smuzaffar",
-            "from_merge_commit": true,
-            "hash": "de2f093603e8e3a5494755b88d4c34f05d45726d",
-            "is_merge_commit": false,
-            "number": "11076",
-            "title": "[20.1.X] Updated root to tip of branch v6-40-00-patches",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11076"
-          }
-        ]
+        "el9_amd64_gcc15": []
       },
       "comp_baseline": "not-found",
       "comp_baseline_state": "errors",
@@ -65,6 +55,12 @@
           "details": {},
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/mon/20.1.ASAN-mon-23/CMSSW_20_1_ASAN_X_2026-12-14-2300/addOnTests.log",
           "passed": true
+        },
+        {
+          "arch": "el9_amd64_gcc15",
+          "details": {},
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/mon/20.1.ASAN-mon-23/CMSSW_20_1_ASAN_X_2026-12-14-2300/addOnTests.log",
+          "passed": true
         }
       ],
       "base_branch": "CMSSW_20_1_X",
@@ -76,20 +72,41 @@
           },
           "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/mon/20.1.ASAN-mon-23/CMSSW_20_1_ASAN_X_2026-12-14-2300/new/logAnalysis.pkl",
           "passed": "passed"
+        },
+        {
+          "arch": "el9_amd64_gcc15",
+          "details": {
+            "ignoreWarning": 2526
+          },
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc15/www/mon/20.1.ASAN-mon-23/CMSSW_20_1_ASAN_X_2026-12-14-2300/new/logAnalysis.pkl",
+          "passed": "passed"
         }
       ],
       "check-headers": "not-found",
       "cmsdistTags": {
-        "el9_amd64_gcc14": "IB/CMSSW_20_1_ASAN_X_2026-12-14-2300/el9_amd64_gcc14"
+        "el9_amd64_gcc14": "IB/CMSSW_20_1_ASAN_X_2026-12-14-2300/el9_amd64_gcc14",
+        "el9_amd64_gcc15": "IB/CMSSW_20_1_ASAN_X_2026-12-14-2300/el9_amd64_gcc15"
       },
       "cmsdist_compared_tags": {
-        "el9_amd64_gcc14": "IB/CMSSW_20_1_ASAN_X_2026-12-11-2300/el9_amd64_gcc14..IB/CMSSW_20_1_ASAN_X_2026-12-14-2300/el9_amd64_gcc14"
+        "el9_amd64_gcc14": "IB/CMSSW_20_1_ASAN_X_2026-12-11-2300/el9_amd64_gcc14..IB/CMSSW_20_1_ASAN_X_2026-12-14-2300/el9_amd64_gcc14",
+        "el9_amd64_gcc15": "IB/CMSSW_20_1_ASAN_X_2026-12-11-2300/el9_amd64_gcc15..IB/CMSSW_20_1_ASAN_X_2026-12-14-2300/el9_amd64_gcc15"
       },
       "cmsdist_merged_prs": {
         "el9_amd64_gcc14": [
           {
             "author_login": "smuzaffar",
             "from_merge_commit": false,
+            "hash": "de2f093603e8e3a5494755b88d4c34f05d45726d",
+            "is_merge_commit": false,
+            "number": "11076",
+            "title": "[20.1.X] Updated root to tip of branch v6-40-00-patches",
+            "url": "https://github.com/cms-sw/cmsdist/pull/11076"
+          }
+        ],
+        "el9_amd64_gcc15": [
+          {
+            "author_login": "smuzaffar",
+            "from_merge_commit": true,
             "hash": "de2f093603e8e3a5494755b88d4c34f05d45726d",
             "is_merge_commit": false,
             "number": "11076",
@@ -106,6 +123,10 @@
       "dupDict": [
         {
           "arch": "el9_amd64_gcc14",
+          "passed": "error"
+        },
+        {
+          "arch": "el9_amd64_gcc15",
           "passed": "error"
         }
       ],
@@ -198,18 +219,37 @@
       "python3_tests": [],
       "release_name": "CMSSW_20_1_ASAN_X_2026-12-14-2300",
       "release_queue": "CMSSW_20_1_ASAN_X",
-      "relvals": [],
+      "relvals": [
+        {
+          "arch": "el9_amd64_gcc14",
+          "details": {
+            "known_failed": 0,
+            "num_failed": 1,
+            "num_passed": 74
+          },
+          "done": false,
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/mon/20.1.ASAN-mon-23/CMSSW_20_1_ASAN_X_2026-12-14-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
+          "passed": false
+        }
+      ],
       "static_checks": "not-found",
       "static_checks_failures": "not-found",
       "static_checks_v2": "not-found",
       "tests_archs": [
-        "el9_amd64_gcc14"
+        "el9_amd64_gcc14",
+        "el9_amd64_gcc15"
       ],
       "utests": [
         {
           "arch": "el9_amd64_gcc14",
           "details": {},
           "file": "['/data/sdt/buildlogs/el9_amd64_gcc14/www/mon/20.1.ASAN-mon-23/CMSSW_20_1_ASAN_X_2026-12-14-2300/new/logAnalysis.pkl']",
+          "passed": "unknown"
+        },
+        {
+          "arch": "el9_amd64_gcc15",
+          "details": {},
+          "file": "['/data/sdt/buildlogs/el9_amd64_gcc15/www/mon/20.1.ASAN-mon-23/CMSSW_20_1_ASAN_X_2026-12-14-2300/new/logAnalysis.pkl']",
           "passed": "unknown"
         }
       ],
