@@ -158,6 +158,21 @@
           "passed": "passed"
         }
       ],
+      "gpu_data": {
+        "qa": {
+          "amd_w7900/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "num_fails": "0"
+            },
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-16-1100/gpu/amd_w7900/unitTests-summary.log",
+            "gpu": "amd_w7900",
+            "passed": "passed",
+            "release_name": "CMSSW_20_1_X_2026-12-16-1100"
+          }
+        },
+        "relvals": {}
+      },
       "hlt-p2-timing": "inprogress",
       "hlt_tests": "inprogress",
       "ib_date": "2026-12-16-1100-0000",
@@ -188,14 +203,49 @@
         }
       ],
       "next_ib": false,
-      "piechart": "inprogress",
+      "other_data": {
+        "relvals": {
+          "rntuple/el9_amd64_gcc14": {
+            "arch": "el9_amd64_gcc14",
+            "details": {
+              "known_failed": 0,
+              "num_failed": 0,
+              "num_passed": 4
+            },
+            "done": false,
+            "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-16-1100/other/rntuple/pyRelValMatrixLogs/run/runall-report-step123-.log",
+            "other": "rntuple",
+            "passed": true,
+            "release_name": "CMSSW_20_1_X_2026-12-16-1100"
+          }
+        }
+      },
+      "piechart": {
+        "data": "el9_amd64_gcc14/38434.21/step3_cpu.resources",
+        "status": "passed"
+      },
       "prod_arch": "el9_amd64_gcc14",
-      "profiling": "inprogress",
+      "profiling": "found",
       "python3_tests": [],
-      "reco_event_loop": "inprogress",
+      "reco_event_loop": {
+        "data": "el9_amd64_gcc14/38434.21/sorted_RES_CPU_step3.html",
+        "status": "passed"
+      },
       "release_name": "CMSSW_20_1_X_2026-12-16-1100",
       "release_queue": "CMSSW_20_1_X",
-      "relvals": [],
+      "relvals": [
+        {
+          "arch": "el9_amd64_gcc14",
+          "details": {
+            "known_failed": 0,
+            "num_failed": 0,
+            "num_passed": 43
+          },
+          "done": false,
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-16-1100/pyRelValMatrixLogs/run/runall-report-step123-.log",
+          "passed": true
+        }
+      ],
       "static_checks": "inprogress",
       "static_checks_failures": "not-found",
       "static_checks_v2": "inprogress",
@@ -206,9 +256,11 @@
       "utests": [
         {
           "arch": "el9_amd64_gcc14",
-          "details": {},
-          "file": "['/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-16-1100/new/logAnalysis.pkl']",
-          "passed": "unknown"
+          "details": {
+            "num_fails": "0"
+          },
+          "file": "/data/sdt/buildlogs/el9_amd64_gcc14/www/wed/20.1-wed-11/CMSSW_20_1_X_2026-12-16-1100/unitTests-summary.log",
+          "passed": "passed"
         },
         {
           "arch": "el8_amd64_gcc14",
@@ -218,7 +270,10 @@
         }
       ],
       "valgrind": "not-found",
-      "vtune": "inprogress"
+      "vtune": {
+        "data": "el9_amd64_gcc14/38434.21/r-step3-38434.21-hs/",
+        "status": "passed"
+      }
     },
     {
       "RVExceptions": null,
@@ -845,13 +900,13 @@
         {
           "arch": "el9_aarch64_gcc14",
           "details": {
-            "known_failed": 0,
-            "num_failed": 50,
-            "num_passed": 2251
+            "known_failed": 50,
+            "num_failed": 0,
+            "num_passed": 2792
           },
           "done": false,
           "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-15-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
-          "passed": false
+          "passed": true
         },
         {
           "arch": "el10_amd64_gcc15",
@@ -5568,7 +5623,7 @@
       },
       "cmsdist_compared_tags": {
         "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-09-1100/el8_amd64_gcc14..IB/CMSSW_20_1_X_2026-12-09-2300/el8_amd64_gcc14",
-        "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-08-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_X_2026-12-09-2300/el9_aarch64_gcc14",
+        "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-09-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_X_2026-12-09-2300/el9_aarch64_gcc14",
         "el9_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-09-1700/el9_amd64_gcc14..IB/CMSSW_20_1_X_2026-12-09-2300/el9_amd64_gcc14"
       },
       "cmsdist_merged_prs": {
@@ -5592,35 +5647,7 @@
             "url": "https://github.com/cms-sw/cmsdist/pull/11065"
           }
         ],
-        "el9_aarch64_gcc14": [
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": false,
-            "hash": "ccf6558459ff8d7aa9ddfe62761e57d789b4be39",
-            "is_merge_commit": false,
-            "number": "11066",
-            "title": "Get the upstream patch for absl/raw_hash_set.h",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11066"
-          },
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": false,
-            "hash": "3c3bb51a6cba279a5f5e529487f0456b2dc763b9",
-            "is_merge_commit": false,
-            "number": "11065",
-            "title": "rocm/miopen: adjust boost/clang-tidy patches for rocm 10.2",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11065"
-          },
-          {
-            "author_login": "cms-sw",
-            "from_merge_commit": false,
-            "hash": "006998db58f63117d23df130ac0fae87df6b1f54",
-            "is_merge_commit": false,
-            "number": "11067",
-            "title": "Fix ucx bfd support for riscv64",
-            "url": "https://github.com/cms-sw/cmsdist/pull/11067"
-          }
-        ],
+        "el9_aarch64_gcc14": [],
         "el9_amd64_gcc14": []
       },
       "comp_baseline": "not-found",
@@ -6873,12 +6900,6 @@
           "passed": true
         },
         {
-          "arch": "el9_aarch64_gcc14",
-          "details": {},
-          "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/addOnTests.log",
-          "passed": true
-        },
-        {
           "arch": "el10_amd64_gcc15",
           "details": {},
           "file": "/data/sdt/buildlogs/el10_amd64_gcc15/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/addOnTests.log",
@@ -6913,14 +6934,6 @@
             "ignoreWarning": 914
           },
           "file": "/data/sdt/buildlogs/el8_amd64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/new/logAnalysis.pkl",
-          "passed": "passed"
-        },
-        {
-          "arch": "el9_aarch64_gcc14",
-          "details": {
-            "ignoreWarning": 453
-          },
-          "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/new/logAnalysis.pkl",
           "passed": "passed"
         },
         {
@@ -6976,7 +6989,6 @@
       "cmsdist_compared_tags": {
         "el10_amd64_gcc15": "ERR/CMSSW_20_1_X_2026-12-08-2300/el10_amd64_gcc15..ERR/CMSSW_20_1_X_2026-12-08-2300/el10_amd64_gcc15",
         "el8_amd64_gcc14": "IB/CMSSW_20_1_X_2026-12-08-2300/el8_amd64_gcc14..IB/CMSSW_20_1_X_2026-12-08-2300/el8_amd64_gcc14",
-        "el9_aarch64_gcc14": "IB/CMSSW_20_1_X_2026-12-08-2300/el9_aarch64_gcc14..IB/CMSSW_20_1_X_2026-12-08-2300/el9_aarch64_gcc14",
         "el9_amd64_gcc15": "IB/CMSSW_20_1_X_2026-12-08-2300/el9_amd64_gcc15..IB/CMSSW_20_1_X_2026-12-08-2300/el9_amd64_gcc15",
         "el9_amd64_gcc16": "IB/CMSSW_20_1_X_2026-12-08-2300/el9_amd64_gcc16..IB/CMSSW_20_1_X_2026-12-08-2300/el9_amd64_gcc16",
         "fc42_riscv64_gcc15": "ERR/CMSSW_20_1_X_2026-12-08-2300/fc42_riscv64_gcc15..ERR/CMSSW_20_1_X_2026-12-08-2300/fc42_riscv64_gcc15"
@@ -6984,7 +6996,6 @@
       "cmsdist_merged_prs": {
         "el10_amd64_gcc15": [],
         "el8_amd64_gcc14": [],
-        "el9_aarch64_gcc14": [],
         "el9_amd64_gcc15": [],
         "el9_amd64_gcc16": [],
         "fc42_riscv64_gcc15": []
@@ -7001,10 +7012,6 @@
         },
         {
           "arch": "el8_amd64_gcc14",
-          "passed": "passed"
-        },
-        {
-          "arch": "el9_aarch64_gcc14",
           "passed": "passed"
         },
         {
@@ -7181,17 +7188,6 @@
           "passed": false
         },
         {
-          "arch": "el9_aarch64_gcc14",
-          "details": {
-            "known_failed": 50,
-            "num_failed": 1,
-            "num_passed": 3652
-          },
-          "done": true,
-          "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/pyRelValMatrixLogs/run/runall-report-step123-.log",
-          "passed": false
-        },
-        {
           "arch": "el10_amd64_gcc15",
           "details": {
             "known_failed": 0,
@@ -7234,7 +7230,6 @@
       "tests_archs": [
         "el10_amd64_gcc15",
         "el8_amd64_gcc14",
-        "el9_aarch64_gcc14",
         "el9_amd64_gcc15",
         "el9_amd64_gcc16",
         "fc42_riscv64_gcc15"
@@ -7254,14 +7249,6 @@
             "num_fails": "7"
           },
           "file": "/data/sdt/buildlogs/el8_amd64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/unitTests-summary.log",
-          "passed": "failed"
-        },
-        {
-          "arch": "el9_aarch64_gcc14",
-          "details": {
-            "num_fails": "7"
-          },
-          "file": "/data/sdt/buildlogs/el9_aarch64_gcc14/www/tue/20.1-tue-23/CMSSW_20_1_X_2026-12-08-2300/unitTests-summary.log",
           "passed": "failed"
         },
         {
