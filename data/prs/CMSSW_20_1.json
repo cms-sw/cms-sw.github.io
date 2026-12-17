@@ -487,6 +487,38 @@
       "updated_at": "1796118288",
       "user": "bapavlov"
     },
+    "51148": {
+      "additions": 27,
+      "auther_ref": "fix-ecalcontainer-threadlocal",
+      "auther_sha": "66cefe71c3600410afe1d806cceb0dd05d6c3fcd",
+      "author": "raoatifshad",
+      "body": "#### PR description:\n\nFixes the static analyzer warnings `[threadsafety.StaticLocal]` and `[cms.FunctionChecker]` at `DataFormats/EcalDetId/interface/EcalContainer.h:40`, reported about 1,600 times in the IB static analysis (once for every package that includes the header).\n\n- The non-const `operator[]` returned a shared `static Item dummy` for a non-ECAL DetId, so a write through such a DetId was silently lost. It now throws a `cms::Exception` instead.\n- The const `operator[]` is unchanged and still returns a default value.\n- Removed the old CINT/REFLEX preprocessor block around `dummy_item()` and commented-out debug code.\n- Added a unit test for the invalid-DetId case.",
+      "branch": "master",
+      "changed_files": 2,
+      "closed_at": "1797504291",
+      "comments": 20,
+      "commits": 1,
+      "created_at": "1780924593",
+      "deletions": 18,
+      "labels": [
+        "code-checks-approved",
+        "fully-signed",
+        "orp-approved",
+        "simulation-approved",
+        "tests-approved"
+      ],
+      "merge_commit_sha": "63a335ce5873dd446cfe02f21b1d551ee8c59321",
+      "merged_at": "1797504291",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_20_1_X",
+      "number": 51148,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "Warning fix: Make EcalContainer invalid-id dummy thread-local",
+      "updated_at": "1797504292",
+      "user": "raoatifshad"
+    },
     "51281": {
       "additions": 5,
       "auther_ref": "fix-pythia8-lhe-initiator-info-master",
