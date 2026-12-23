@@ -300,6 +300,39 @@
       "title": "Use tensorflow-sources as BuildRequires to avoid deploying it",
       "updated_at": "1797864381",
       "user": "smuzaffar"
+    },
+    "11098": {
+      "additions": 1025,
+      "auther_ref": "IB/CMSSW_20_1_X/master_rocm-10.2-backports",
+      "auther_sha": "22fd278ae6d868a8a582107936992c0eeacbecb5",
+      "author": "fwyzard",
+      "body": "Backport bug fixes from the ROCm development branch: \r\n  - return errors from `hipblasLtCreate` instead of calling `exit()`;\r\n  - fix wrong code from the `StructurizeCFG` llvm pass.\r\n\r\nDo not use hipBLASLt inside rocBLAS:\r\n  - its use may trigger a bug in PyTorch 2.15;\r\n  - in a microbenchmark hipBLASLt is slower for half and double precision on MI300X, and is not used on W7900;\r\n  - comparing the Run 3 and Run 4 HLT does not show any impact on the performance.",
+      "branch": "IB/CMSSW_20_1_X/master",
+      "changed_files": 5,
+      "closed_at": "1798060666",
+      "comments": 14,
+      "commits": 3,
+      "created_at": "1797934822",
+      "deletions": 0,
+      "labels": [
+        "bug-fix",
+        "externals-approved",
+        "fully-signed",
+        "ngt",
+        "orp-approved",
+        "tests-approved",
+        "urgent"
+      ],
+      "merge_commit_sha": "42e2f85f67e8a78650546d9ebe8d2e2e337fdeff",
+      "merged_at": "1798060666",
+      "merged_by": "smuzaffar",
+      "number": 11098,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "ROCm bugfixes",
+      "updated_at": "1798060684",
+      "user": "fwyzard"
     }
   },
   "cmssw": {
