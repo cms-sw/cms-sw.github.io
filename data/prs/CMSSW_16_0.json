@@ -1,6 +1,37 @@
 {
   "cmsdist": {},
   "cmssw": {
+    "52767": {
+      "additions": 1,
+      "auther_ref": "fix-dsa-csc-segments-16-0-x",
+      "auther_sha": "01a33e72f976df573cf0f9829aee9f11c14740c4",
+      "author": "sathabbott",
+      "body": ">  AI generated content\n\n#### PR description\n\nFixes #52766\n\nCount valid cathode strip chamber (CSC) segments in `DSAMuonTableProducer::getSegments` by testing `MuonSubdetId::CSC` before incrementing `nHitsCSC`. The previous condition tested for a drift tube (DT) a second time. With this change, `DSAMuon_nCSCSegments` counts CSC segments and `DSAMuon_nSegments` stores the sum of the DT and CSC counts.\n\n#### PR validation\n\nRan `PAT,NANO:@EXO` and the flat NanoAOD merge twice on the first 250 events of the same central 2024 `TTALPto2Mu` AODSIM file in `CMSSW_16_0_X_2026-12-06-0000`. The baseline used the installed producer. For the second run, we rebuilt `PhysicsTools/NanoAOD` with this patch. Both runs used identical configurations with `Run3_2024` and global tag `150X_mcRun3_2024_realistic_v2`, and both wrote all 250 events.\n\n- For all 916 displaced standalone muons, the patched DT, CSC and total counts agreed with an independent count of valid DT and CSC segments on the input AOD tracks. This included 412 muons with only CSC segments, all of which had a stored total of zero before the fix.\n- Of 56 `DSAMuon` columns, only `DSAMuon_nCSCSegments` and `DSAMuon_nSegments` changed. Each changed for the same 852 muons.\n- Before the fix, 249 muons had more shared segments than total segments (`DSAMuon_muonMatch1 > DSAMuon_nSegments`). After the fix, zero did.\n\n<details>\n<summary>AODSIM input file</summary>\n\n```text\n/store/mc/RunIII2024Summer24DRPremix/TTALPto2Mu_Fil-MuVtxR7Z10-MuFromALP_Par-ctau-1e-2mm-MALP-0p35_TuneCP5_13p6TeV_madgraph-pythia8/AODSIM/140X_mcRun3_2024_realistic_v26-v2/2550000/4982a220-901a-4823-8382-50085ee6bccd.root\n```\n\n</details>\n\n#### Release target\n\nBackport of #52768 to `CMSSW_16_0_X` for EXONanoAOD production.\n\nAssisted-by: codex:gpt-6.2-astra (implementation, validation and PR drafting)\n",
+      "branch": "CMSSW_16_0_X",
+      "changed_files": 1,
+      "closed_at": "1797408507",
+      "comments": 8,
+      "commits": 1,
+      "created_at": "1796746624",
+      "deletions": 1,
+      "labels": [
+        "fully-signed",
+        "orp-approved",
+        "tests-approved",
+        "xpog-approved"
+      ],
+      "merge_commit_sha": "83858d5411036a1eedd9efe667b642904290284d",
+      "merged_at": "1797408507",
+      "merged_by": "cmsbuild",
+      "milestone": "CMSSW_16_0_X",
+      "number": 52767,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "closed",
+      "title": "[16_0_X] Fix CSC segment counting in the EXONanoAOD DSA muon table",
+      "updated_at": "1797408508",
+      "user": "sathabbott"
+    },
     "52833": {
       "additions": 34,
       "auther_ref": "reset-g4-allocators-per-event-16_0_X",
