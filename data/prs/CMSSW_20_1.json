@@ -826,6 +826,61 @@
       "title": "Mark the SoA methods as constexpr where possible",
       "updated_at": "1798476931",
       "user": "fwyzard"
+    },
+    "52935": {
+      "additions": 10,
+      "auther_ref": "Phase2L1ParticleFlow-missing-std",
+      "auther_sha": "c9aa0b4218b27cb2538dc146a3fe896cec449469",
+      "author": "dan131riley",
+      "body": "#### PR description:\n\nFixes some additional instances of missing `std::`, restoring the original function prior to the removal of the global `using namespace std;`.\n\n#### PR validation:\n\nCompiles without warning, no ASAN hits in a test run, purely technical fix to improve code quality.",
+      "branch": "master",
+      "changed_files": 1,
+      "comments": 8,
+      "commits": 1,
+      "created_at": "1798464094",
+      "deletions": 10,
+      "labels": [
+        "code-checks-approved",
+        "fully-signed",
+        "l1-approved",
+        "orp-pending",
+        "tests-approved"
+      ],
+      "milestone": "CMSSW_20_1_X",
+      "number": 52935,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "open",
+      "title": "Add missing std:: to L1TCorrelatorLayer1Producer",
+      "updated_at": "1798483752",
+      "user": "dan131riley"
+    },
+    "52936": {
+      "additions": 13,
+      "auther_ref": "fixRNTuple",
+      "auther_sha": "c5da8026f8f95c6b6436142c0589e1cd7fe48bf8",
+      "author": "makortel",
+      "body": "#### PR description:\n\nThe https://github.com/cms-sw/cmssw/pull/52875 lead to similar deprecation compilation warnings in ROOT 6.42 as reported in https://github.com/cms-sw/framework-team/issues/2487 as well as segfaults in `TestRNTupleTempLayout` test. This PR fixes both (note the target branch).\n\nResolves https://github.com/cms-sw/framework-team/issues/2554\n\n#### PR validation:\n\nThe unit test `TestRNTupleTempLayout` succeeds in CMSSW_20_1_ROOT642_X_2026-12-27-2300",
+      "branch": "CMSSW_20_1_ROOT6_X",
+      "changed_files": 2,
+      "comments": 8,
+      "commits": 1,
+      "created_at": "1798472327",
+      "deletions": 8,
+      "labels": [
+        "code-checks-approved",
+        "core-pending",
+        "orp-pending",
+        "pending-signatures",
+        "tests-approved"
+      ],
+      "number": 52936,
+      "release-notes": [],
+      "review_comments": 0,
+      "state": "open",
+      "title": "[ROOT642_X,ROOT6_X] Fix segfaults from lazily loaded RNTuple cluster metadata with ROOT 6.42",
+      "updated_at": "1798491408",
+      "user": "makortel"
     }
   }
 }
